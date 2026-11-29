@@ -39,13 +39,13 @@
                          "name":  "Meridian",
                          "tagline":  "Triton\u0027s browser and web runtime, built on Chromium.",
                          "description":  "Meridian is Triton\u0027s Chromium-based browser and web runtime. Built on **JCEF** (Java Chromium Embedded Framework), it renders the modern web inside Echelon without depending on an outside browser.\n\nMeridian doesn\u0027t only show pages. Web interfaces and Progressive Web Apps run as first-class Echelon apps: a PWA or self-hosted web UI opens in its own Meridian window, sits on the desktop as a tile, and behaves like any other Triton program.\n\n## Selenium integration\n* **Scripting:** inject and run scripts against loaded pages to customize, extend, or connect web content to Triton.\n* **Automation:** drive pages programmatically for navigation, form filling, data extraction, and repeatable workflows.\n* **Web apps as Triton apps:** wrap web interfaces and PWAs so they launch, dock, and run inside Echelon.\n\nFormerly ChromeSD. Meridian is the bridge between Triton and the web.",
-                         "version":  "1.1.3",
+                         "version":  "1.1.4",
                          "author":  "ZeroC0deT1me",
                          "category":  "Browser",
                          "path":  "desktop/container/applications/Meridian",
-                         "url":  "meridian-v1.1.3/Meridian.zip",
-                         "sha256":  "6039bbcc9b4f485404e8f9655ff48f696b9e3fd10d468f221349b9d8a71c8de1",
-                         "size":  6877316,
+                         "url":  "meridian-v1.1.4/Meridian.zip",
+                         "sha256":  "dc4d0ec3591f5dcef9e976e22b863c39fc29c7d25aeef0e59deba267152d9373",
+                         "size":  6711114,
                          "art":  {
                                      "logo":  "art/meridian/desktop_logo.png",
                                      "banner":  "art/meridian/banner.png"
@@ -85,13 +85,13 @@
                          "id":  "youtube",
                          "name":  "Youtube",
                          "description":  "PWA version of YouTube via Triton Meridian",
-                         "version":  "1.0.4",
+                         "version":  "1.0.5",
                          "author":  "ZeroC0deT1me",
                          "category":  "Meridian Application",
                          "path":  "desktop/container/applications/Youtube",
-                         "url":  "youtube-v1.0.4/Youtube.zip",
-                         "sha256":  "5720298f1ad2e82b1ab53b0f31c2b6a16686f565244b8c568205704f9096b6f8",
-                         "size":  53436,
+                         "url":  "youtube-v1.0.5/Youtube.zip",
+                         "sha256":  "c0812cb4eee39303ff1b9e6d6c3d7ce1038e5354666c2bbeb812d71935c40de9",
+                         "size":  26379,
                          "art":  {
 
                                  },
@@ -319,13 +319,13 @@
                          "id":  "openidea",
                          "name":  "OpenIDEA",
                          "description":  "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "l0ng-ai",
                          "category":  "Developer Tool",
                          "path":  "desktop/container/applications/OpenIDEA",
-                         "url":  "openidea-v1.0.1/OpenIDEA.zip",
-                         "sha256":  "c9c2d8a08eab5c580c83dbdc0d3a4eb129275b5e7ed24cc7b38248cacccad49f",
-                         "size":  34261,
+                         "url":  "openidea-v1.0.2/OpenIDEA.zip",
+                         "sha256":  "0ae3cd5a4d3dfaefa0ac2bf7c069ddd274b1f85806b07563334093a7e13e5380",
+                         "size":  20893,
                          "art":  {
                                      "logo":  "art/openidea/desktop_logo.png"
                                  }
@@ -334,13 +334,13 @@
                          "id":  "autopsy",
                          "name":  "Autopsy",
                          "description":  "Autopsy, the open-source digital forensics platform, inside Triton. The first open downloads Autopsy (about 1.2 GB) into Triton\u0027s folder and unpacks it there without installing anything on the PC, with its settings kept in your Triton user folder. Windows only.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "sleuthkit",
                          "category":  "Security",
                          "path":  "desktop/container/applications/Autopsy",
-                         "url":  "autopsy-v1.0.1/Autopsy.zip",
-                         "sha256":  "f8f6a2dd0f8f7a3641907aacf90fc3f6ea3d8f4f4605cf46b2aa1a49c1affb92",
-                         "size":  114275,
+                         "url":  "autopsy-v1.0.2/Autopsy.zip",
+                         "sha256":  "a7718f0deddef8c42c18a07469553ac499f5846afdd847ec8ed87fd204fb18e8",
+                         "size":  100897,
                          "art":  {
                                      "logo":  "art/autopsy/desktop_logo.png"
                                  }
@@ -391,13 +391,13 @@
                          "id":  "package-manager",
                          "name":  "Package Manager",
                          "description":  "The Triton app store: browse the triton-package catalogue, then install, update and remove apps. Triton keeps it up to date on its own.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Package Manager",
-                         "url":  "package-manager-v1.0.1/Package-Manager.zip",
-                         "sha256":  "c1f4eca5fb956e7dc51505d9f3ec66e34859452919b86ac923e2a9b1995f6b56",
-                         "size":  450777,
+                         "url":  "package-manager-v1.0.2/Package-Manager.zip",
+                         "sha256":  "28848992ddd7493ca1c840d6a25423ea29b9c48305bef6360c05b61d6428218a",
+                         "size":  450617,
                          "art":  {
                                      "logo":  "art/package-manager/desktop_logo.png"
                                  }
@@ -436,13 +436,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.1/Triton-Store.zip",
-                         "sha256":  "661c72971d33734eac6d6ce3193a8b0fbf2f0c477f085c4ef1bbea189dd0d788",
-                         "size":  160312,
+                         "url":  "triton-store-v1.0.2/Triton-Store.zip",
+                         "sha256":  "a5278834cc98945498d113eef8aa7128ad6cff292c0760ac1575385ffd05fbed",
+                         "size":  162859,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -526,13 +526,13 @@
                          "id":  "troy",
                          "name":  "Troy",
                          "description":  "Troy\u0027s chat page in Meridian. Pick Troy in the model menu and he answers like he does by voice, running his skills (volume, apps and the rest) and speaking the reply, or pick the local Qwen model for a free chat on this computer. The first open sets up Qwen inside Triton\u0027s folder; after that it opens right away.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Meridian Application",
                          "path":  "desktop/container/applications/Troy",
-                         "url":  "troy-v1.0.0/Troy.zip",
-                         "sha256":  "3896629f365bd0b0ef7bb52e762786391493b167b1aebac509d6a35b5d6c50ca",
-                         "size":  39997,
+                         "url":  "troy-v1.0.1/Troy.zip",
+                         "sha256":  "f6b5a614086db9c295d6e28d9a1450a3b9c569b4875d582f3f9f1364878de939",
+                         "size":  40401,
                          "art":  {
                                      "logo":  "art/troy/desktop_logo.png"
                                  },
