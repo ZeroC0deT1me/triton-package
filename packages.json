@@ -279,21 +279,6 @@
                                       ]
                      },
                      {
-                         "id":  "anasynthe",
-                         "name":  "Anasynthe",
-                         "description":  "Rebuilds strip-shredded documents from scans or photos, with a trained edge matcher and OCR verification.",
-                         "version":  "1.0.1",
-                         "author":  "ZeroC0deT1me",
-                         "category":  "Application",
-                         "path":  "desktop/container/applications/Anasynthe",
-                         "url":  "anasynthe-v1.0.1/Anasynthe.zip",
-                         "sha256":  "c4ca3961cb07fe24d0264d03a765070f38b0b2c1fa462c79e0c35e9755c43dec",
-                         "size":  4625458,
-                         "art":  {
-                                     "logo":  "art/anasynthe/desktop_logo.png"
-                                 }
-                     },
-                     {
                          "id":  "games",
                          "name":  "Games",
                          "description":  "Your game library in one place: browse, search and play",
