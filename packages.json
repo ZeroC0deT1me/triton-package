@@ -282,13 +282,13 @@
                          "id":  "games",
                          "name":  "Games",
                          "description":  "Your game library in one place: browse, search and play",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Games",
-                         "url":  "games-v1.0.1/Games.zip",
-                         "sha256":  "c808341adfd10839c137f1ad3ca45a4221199ef930e52b1386f9bdb5f10bba51",
-                         "size":  74007,
+                         "url":  "games-v1.0.2/Games.zip",
+                         "sha256":  "b7f98bd173c2ae6218666605646906a7786b9e053df0eb62a77f55c315dbb72c",
+                         "size":  75713,
                          "art":  {
                                      "logo":  "art/games/desktop_logo.png",
                                      "banner":  "art/games/banner-v2.png"
@@ -606,14 +606,14 @@
                      {
                          "id":  "gba",
                          "name":  "GBA",
-                         "description":  "Game Boy Advance emulator with sound, battery saves (SRAM, Flash, EEPROM), the cartridge clock, save states, fast-forward and a debugger. Bring your own .gba or .zip ROMs; no BIOS file needed.",
-                         "version":  "1.0.0",
+                         "description":  "Game Boy Advance emulator with sound, battery saves (SRAM, Flash, EEPROM), the cartridge clock, save states, fast-forward and a debugger. Comes with 2048 Too, a free tile-merging puzzle; bring your own .gba or .zip ROMs for anything else. No BIOS file needed.",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/GBA",
-                         "url":  "gba-v1.0.0/GBA.zip",
-                         "sha256":  "fd2c0369312c469a8c526e77b8726c00db4272b7a3b02e3bcbe40261c5daabbc",
-                         "size":  87491,
+                         "url":  "gba-v1.0.1/GBA.zip",
+                         "sha256":  "a55d3854a7819f58c2f9015f5a09af983da039b50f506eac8a1b4c461e6df44e",
+                         "size":  113886,
                          "art":  {
                                      "logo":  "art/gba/desktop_logo.png"
                                  },
