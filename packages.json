@@ -318,14 +318,14 @@
                      {
                          "id":  "autopsy",
                          "name":  "Autopsy",
-                         "description":  "Autopsy, the open-source digital forensics platform, inside Triton. The first open downloads Autopsy (about 1.2 GB) into Triton\u0027s folder and unpacks it there without installing anything on the PC, with its settings kept in your Triton user folder. Windows only.",
-                         "version":  "1.0.2",
+                         "description":  "Autopsy, the open-source digital forensics platform, inside Triton. The first open downloads Autopsy (about 1.2 GB) into Triton\u0027s folder and unpacks it there without installing it on the PC, with its settings kept in your Triton user folder. Windows and Linux (x64); on Linux it may ask for your password once to install the disk-image libraries it needs.",
+                         "version":  "1.0.3",
                          "author":  "sleuthkit",
                          "category":  "Security",
                          "path":  "desktop/container/applications/Autopsy",
-                         "url":  "autopsy-v1.0.2/Autopsy.zip",
-                         "sha256":  "a7718f0deddef8c42c18a07469553ac499f5846afdd847ec8ed87fd204fb18e8",
-                         "size":  100897,
+                         "url":  "autopsy-v1.0.3/Autopsy.zip",
+                         "sha256":  "008654c9d402e0c382edb1e237e7688e9f999b77ef60ec631a5b19fab3d55cf1",
+                         "size":  108592,
                          "art":  {
                                      "logo":  "art/autopsy/desktop_logo.png"
                                  }
