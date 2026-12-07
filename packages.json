@@ -289,6 +289,7 @@
                          "url":  "games-v1.0.2/Games.zip",
                          "sha256":  "b7f98bd173c2ae6218666605646906a7786b9e053df0eb62a77f55c315dbb72c",
                          "size":  75713,
+                         "triton.min":  "p155-b8",
                          "art":  {
                                      "logo":  "art/games/desktop_logo.png",
                                      "banner":  "art/games/banner-v2.png"
@@ -297,6 +298,17 @@
                                           {
                                               "id":  "meridian",
                                               "min":  "1.1.3"
+                                          }
+                                      ],
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "url":  "games-v1.0.0/Games.zip",
+                                              "sha256":  "2b03bf556801d179842d7492aea9004b81434baa75f1e1f8c80d411294a056c8",
+                                              "size":  85880,
+                                              "requires":  [
+
+                                                           ]
                                           }
                                       ]
                      },
@@ -376,13 +388,13 @@
                          "id":  "package-manager",
                          "name":  "Package Manager",
                          "description":  "The Triton app store: browse the triton-package catalogue, then install, update and remove apps. Triton keeps it up to date on its own.",
-                         "version":  "1.0.2",
+                         "version":  "1.0.3",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Package Manager",
-                         "url":  "package-manager-v1.0.2/Package-Manager.zip",
-                         "sha256":  "28848992ddd7493ca1c840d6a25423ea29b9c48305bef6360c05b61d6428218a",
-                         "size":  450617,
+                         "url":  "package-manager-v1.0.3/Package-Manager.zip",
+                         "sha256":  "659a590b5b9cf6db3744376d418af7ddc676772f1574d752368bad415aec9ea2",
+                         "size":  471736,
                          "art":  {
                                      "logo":  "art/package-manager/desktop_logo.png"
                                  }
@@ -421,13 +433,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.2",
+                         "version":  "1.0.3",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.2/Triton-Store.zip",
-                         "sha256":  "a5278834cc98945498d113eef8aa7128ad6cff292c0760ac1575385ffd05fbed",
-                         "size":  162859,
+                         "url":  "triton-store-v1.0.3/Triton-Store.zip",
+                         "sha256":  "f86208a3f3b411f7c7ec0bdab5dfdcb95bb39cab6913874f4a4d881ea71c05d0",
+                         "size":  180847,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -622,5 +634,24 @@
                                             "Games"
                                         ]
                      }
-                 ]
+                 ],
+    "bundles":  [
+                    {
+                        "id":  "cyber-box",
+                        "name":  "Cyber Box",
+                        "version":  "1.0.0",
+                        "tagline":  "Forensics, geolocation and reverse engineering, in one desktop folder.",
+                        "description":  "Five investigation tools, filed together in a Cyber Box folder on your desktop.\n\nAutopsy, the open-source digital forensics platform. Geo Sleuth, which finds where a photo was taken. God's Eye View, a live 3D globe of aircraft, ships, satellites and public cameras. Ghidra, the NSA's reverse-engineering suite. JD-GUI, the Java decompiler.\n\nGet the bundle and every app you don't have yet is installed, with the folder. Apps you already have stay as they are, and each one still updates on its own.",
+                        "author":  "ZeroC0deT1me",
+                        "folder":  "Cyber Box",
+                        "icon":  "default:folder/cyber",
+                        "apps":  [
+                                     "autopsy",
+                                     "geo-sleuth",
+                                     "gods-eye-view",
+                                     "ghidra",
+                                     "jd-gui"
+                                 ]
+                    }
+                ]
 }
