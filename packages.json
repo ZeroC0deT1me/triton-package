@@ -39,17 +39,29 @@
                          "name":  "Meridian",
                          "tagline":  "Triton\u0027s browser and web runtime, built on Chromium.",
                          "description":  "Meridian is Triton\u0027s Chromium-based browser and web runtime. Built on **JCEF** (Java Chromium Embedded Framework), it renders the modern web inside Echelon without depending on an outside browser.\n\nMeridian doesn\u0027t only show pages. Web interfaces and Progressive Web Apps run as first-class Echelon apps: a PWA or self-hosted web UI opens in its own Meridian window, sits on the desktop as a tile, and behaves like any other Triton program.\n\n## Selenium integration\n* **Scripting:** inject and run scripts against loaded pages to customize, extend, or connect web content to Triton.\n* **Automation:** drive pages programmatically for navigation, form filling, data extraction, and repeatable workflows.\n* **Web apps as Triton apps:** wrap web interfaces and PWAs so they launch, dock, and run inside Echelon.\n\nFormerly ChromeSD. Meridian is the bridge between Triton and the web.",
-                         "version":  "1.1.4",
+                         "version":  "1.1.5",
                          "author":  "ZeroC0deT1me",
                          "category":  "Browser",
                          "path":  "desktop/container/applications/Meridian",
-                         "url":  "meridian-v1.1.4/Meridian.zip",
-                         "sha256":  "dc4d0ec3591f5dcef9e976e22b863c39fc29c7d25aeef0e59deba267152d9373",
-                         "size":  6711114,
+                         "url":  "meridian-v1.1.5/Meridian.zip",
+                         "sha256":  "389f5e326729b6537d7ba8b3ec043e887f516cbaf2f4ea0f69fcc9e3d0a73552",
+                         "size":  6718421,
+                         "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/meridian/desktop_logo.png",
                                      "banner":  "art/meridian/banner.png"
-                                 }
+                                 },
+                         "versions":  [
+                                          {
+                                              "version":  "1.1.4",
+                                              "url":  "meridian-v1.1.4/Meridian.zip",
+                                              "sha256":  "dc4d0ec3591f5dcef9e976e22b863c39fc29c7d25aeef0e59deba267152d9373",
+                                              "size":  6711114,
+                                              "requires":  [
+
+                                                           ]
+                                          }
+                                      ]
                      },
                      {
                          "id":  "libreoffice",
@@ -70,13 +82,13 @@
                          "id":  "tts",
                          "name":  "TTS",
                          "description":  "Text to Speech Application via Troy Voice Interface",
-                         "version":  "1.0.2",
+                         "version":  "1.0.3",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/TTS",
-                         "url":  "tts-v1.0.2/TTS.zip",
-                         "sha256":  "0d36c4144cec912dc240798cebe7b740b0d00a14a0858057ce19c0aeb589b838",
-                         "size":  38059,
+                         "url":  "tts-v1.0.3/TTS.zip",
+                         "sha256":  "48ee6f4a9b3668ea394e64442c28218532933464811792c5d4156c928ff3b29d",
+                         "size":  40059,
                          "art":  {
                                      "logo":  "art/tts/desktop_logo.png"
                                  }
@@ -121,29 +133,41 @@
                          "id":  "vortex",
                          "name":  "Vortex",
                          "description":  "Triton Modification Loader Interface",
-                         "version":  "1.0.2",
+                         "version":  "1.0.3",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Tool",
                          "path":  "desktop/container/applications/Vortex",
-                         "url":  "vortex-v1.0.2/Vortex.zip",
-                         "sha256":  "293c7b168cdc33c78719c307808b80eb8239421a8961013cdec4e0e2e53d8f75",
-                         "size":  1102590,
+                         "url":  "vortex-v1.0.3/Vortex.zip",
+                         "sha256":  "1812a32116fa454f4ba876339e37006772bf9d818af1e55287e292f01df38c04",
+                         "size":  1105457,
+                         "triton.min":  "p156-b1",
                          "art":  {
                                      "banner":  "art/vortex/banner-v2.png",
                                      "logo":  "art/vortex/desktop_logo.png"
-                                 }
+                                 },
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.2",
+                                              "url":  "vortex-v1.0.2/Vortex.zip",
+                                              "sha256":  "293c7b168cdc33c78719c307808b80eb8239421a8961013cdec4e0e2e53d8f75",
+                                              "size":  1102590,
+                                              "requires":  [
+
+                                                           ]
+                                          }
+                                      ]
                      },
                      {
                          "id":  "proteus",
                          "name":  "Proteus",
                          "description":  "Triton Framework Visualizer",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "Developer Tool",
                          "path":  "desktop/container/applications/Proteus",
-                         "url":  "proteus-v1.0.1/Proteus.zip",
-                         "sha256":  "f9971019e65261ebd26ed3dfbeada3cbc8dc7c4b6fc418d92a1303219f7ce30d",
-                         "size":  1524321,
+                         "url":  "proteus-v1.0.2/Proteus.zip",
+                         "sha256":  "b45621271d52892b895c2c7169d9e7f188d6970c3850b7550747afc293a90108",
+                         "size":  1526518,
                          "art":  {
                                      "banner":  "art/proteus/banner.png",
                                      "logo":  "art/proteus/desktop_logo.png"
@@ -218,17 +242,29 @@
                          "id":  "terminal",
                          "name":  "Terminal",
                          "description":  "",
-                         "version":  "1.0.2",
+                         "version":  "1.0.3",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Terminal",
-                         "url":  "terminal-v1.0.2/Terminal.zip",
-                         "sha256":  "03ebeec5b9245bd7026e74e425d5c6001bd5b72d086decd0e2933c90652159c6",
-                         "size":  38816,
+                         "url":  "terminal-v1.0.3/Terminal.zip",
+                         "sha256":  "ac96646276a6ad76d116069b72003fc2eaab3bc2ed828723809afe5f2ba146e1",
+                         "size":  38911,
+                         "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/terminal/desktop_logo.png",
                                      "banner":  "art/terminal/banner.png"
-                                 }
+                                 },
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.2",
+                                              "url":  "terminal-v1.0.2/Terminal.zip",
+                                              "sha256":  "03ebeec5b9245bd7026e74e425d5c6001bd5b72d086decd0e2933c90652159c6",
+                                              "size":  38816,
+                                              "requires":  [
+
+                                                           ]
+                                          }
+                                      ]
                      },
                      {
                          "id":  "gods-eye-view",
@@ -463,13 +499,13 @@
                          "id":  "contacts",
                          "name":  "Contacts",
                          "description":  "Everyone Triton knows, one card each: names, face and voice profiles and other details.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Contacts",
-                         "url":  "contacts-v1.0.0/Contacts.zip",
-                         "sha256":  "353daa4a340c6de106ac92ff96809182ddd4c90197ee6ed30a5dc45da3b9e145",
-                         "size":  18908,
+                         "url":  "contacts-v1.0.1/Contacts.zip",
+                         "sha256":  "70cf995df8185ccb8c9cdd45ea7b8f258e60bfbf5de0fcc1ae70caa2770796fc",
+                         "size":  26319,
                          "art":  {
                                      "logo":  "art/contacts/desktop_logo.png"
                                  }
@@ -478,13 +514,13 @@
                          "id":  "calendar",
                          "name":  "Calendar",
                          "description":  "Appointments, meetings, calls and events, and who they are with, as a day timeline, a week by the hour or a month at a glance.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Calendar",
-                         "url":  "calendar-v1.0.0/Calendar.zip",
-                         "sha256":  "cb2b45bec26752cede71ec2138ea983f503f56bc842b87c610e92090f59c3240",
-                         "size":  16119,
+                         "url":  "calendar-v1.0.1/Calendar.zip",
+                         "sha256":  "8e87549259906f5ca8f28917613805cc8bcea97ec7ffd9504fccc2ba6d84a65a",
+                         "size":  27138,
                          "art":  {
                                      "logo":  "art/calendar/desktop_logo.png"
                                  }
@@ -493,13 +529,13 @@
                          "id":  "phone",
                          "name":  "Phone",
                          "description":  "Triton as a telephone: today\u0027s calls, call history, a keypad, your contacts and calls to make later.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Phone",
-                         "url":  "phone-v1.0.0/Phone.zip",
-                         "sha256":  "0a7630c7d900db632ced1ed571b9409b3f4837227e99b5ccad1056b5dbbf5321",
-                         "size":  22922,
+                         "url":  "phone-v1.0.1/Phone.zip",
+                         "sha256":  "89f75958eeee66b0539c22e204c4499cc0a535b5c11948815e8284e63c88b260",
+                         "size":  27818,
                          "art":  {
                                      "logo":  "art/phone/desktop_logo.png"
                                  }
@@ -544,13 +580,13 @@
                          "id":  "calculator",
                          "name":  "Calculator",
                          "description":  "Scientific calculator with typed expressions and degree or radian trigonometry.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Calculator",
-                         "url":  "calculator-v1.0.0/Calculator.zip",
-                         "sha256":  "e94139f7b0a00162521256267cc5ed86930cdd97d7b6228fc097ad5e3b573b2b",
-                         "size":  927036,
+                         "url":  "calculator-v1.0.1/Calculator.zip",
+                         "sha256":  "779f58c28984f9fd389a090c4de74b9b8beb5d8309d7c4f3a8692aeeb5da8d0c",
+                         "size":  25909,
                          "art":  {
                                      "logo":  "art/calculator/desktop_logo.png"
                                  }
@@ -559,16 +595,28 @@
                          "id":  "book-reader",
                          "name":  "Book Reader",
                          "description":  "Reads PDF, EPUB and TXT as a two-page spread and can read aloud sentence by sentence. Comes with two classic public-domain books.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Book Reader",
-                         "url":  "book-reader-v1.0.0/Book-Reader.zip",
-                         "sha256":  "f9d46276f8b0d365f4596e1f209d9aefa7decf836741a3ba44b5b0ff6944d483",
-                         "size":  2119519,
+                         "url":  "book-reader-v1.0.1/Book-Reader.zip",
+                         "sha256":  "4e2e68b0b44f3ced504b20dcf55f0a4acd7b775da575898e95c89e8d152a7f27",
+                         "size":  2119781,
+                         "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/book-reader/desktop_logo.png"
-                                 }
+                                 },
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "url":  "book-reader-v1.0.0/Book-Reader.zip",
+                                              "sha256":  "f9d46276f8b0d365f4596e1f209d9aefa7decf836741a3ba44b5b0ff6944d483",
+                                              "size":  2119519,
+                                              "requires":  [
+
+                                                           ]
+                                          }
+                                      ]
                      },
                      {
                          "id":  "media-player",
@@ -589,13 +637,13 @@
                          "id":  "folder-explorer",
                          "name":  "Folder Explorer",
                          "description":  "Browse the folders and files on this computer and open them in Triton apps.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Folder Explorer",
-                         "url":  "folder-explorer-v1.0.0/Folder-Explorer.zip",
-                         "sha256":  "e1ecb44d8bd4c693b0added99fb2eaab5bad1f83bbc5dd63f05e3da7099553ab",
-                         "size":  1469172,
+                         "url":  "folder-explorer-v1.0.1/Folder-Explorer.zip",
+                         "sha256":  "16e694c6d0febd5766ba6a32d5d1157770827728a73dd2e2e9978b19e2e1bc62",
+                         "size":  31300,
                          "art":  {
                                      "logo":  "art/folder-explorer/desktop_logo.png"
                                  }
@@ -619,13 +667,13 @@
                          "id":  "gba",
                          "name":  "GBA",
                          "description":  "Game Boy Advance emulator with sound, battery saves (SRAM, Flash, EEPROM), the cartridge clock, save states, fast-forward and a debugger. Comes with 2048 Too, a free tile-merging puzzle; bring your own .gba or .zip ROMs for anything else. No BIOS file needed.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/GBA",
-                         "url":  "gba-v1.0.1/GBA.zip",
-                         "sha256":  "a55d3854a7819f58c2f9015f5a09af983da039b50f506eac8a1b4c461e6df44e",
-                         "size":  113886,
+                         "url":  "gba-v1.0.2/GBA.zip",
+                         "sha256":  "17e1b5d7a5d14ca89bbb245ba4485014f4cdb218759d1ce48a4f7b3229e3fec2",
+                         "size":  117995,
                          "art":  {
                                      "logo":  "art/gba/desktop_logo.png"
                                  },
@@ -633,6 +681,68 @@
                                             "Application",
                                             "Games"
                                         ]
+                     },
+                     {
+                         "id":  "camera",
+                         "name":  "Camera",
+                         "description":  "Photos and videos from any connected camera, with sound, a self-timer, mirror, grid and a camera picker. It shares the camera with face sign-in and gestures, and lets go of it when hidden.",
+                         "version":  "1.0.0",
+                         "author":  "ZeroC0deT1me",
+                         "category":  "Application",
+                         "path":  "desktop/container/applications/Camera",
+                         "url":  "camera-v1.0.0/Camera.zip",
+                         "sha256":  "d7a0fbb4e6c2691e7f45f9f6d9aa567ac1690938f32872af5c15720692958d62",
+                         "size":  28329,
+                         "triton.min":  "p156-b1",
+                         "art":  {
+                                     "logo":  "art/camera/desktop_logo.png"
+                                 }
+                     },
+                     {
+                         "id":  "weather",
+                         "name":  "Weather",
+                         "description":  "Local weather at a glance: the forecast, rain, wind, humidity and air quality (PM2.5). Opens on the last report straight away, then refreshes. Troy and Luca can open it on any place you ask about. Data from Open-Meteo.",
+                         "version":  "1.0.0",
+                         "author":  "ZeroC0deT1me",
+                         "category":  "Application",
+                         "path":  "desktop/container/applications/Weather",
+                         "url":  "weather-v1.0.0/Weather.zip",
+                         "sha256":  "0f20981645b78d74caf1ad1e7c0b75a80cccdd2f08f92e85bef3af3fc4455569",
+                         "size":  36533,
+                         "triton.min":  "p156-b1",
+                         "art":  {
+                                     "logo":  "art/weather/desktop_logo.png"
+                                 }
+                     },
+                     {
+                         "id":  "module-restorer",
+                         "name":  "Module Restorer",
+                         "description":  "Browse the storage bin and put archived apps back where they were.",
+                         "version":  "1.0.0",
+                         "author":  "ZeroC0deT1me",
+                         "category":  "System Tool",
+                         "path":  "desktop/container/applications/Module Restorer",
+                         "url":  "module-restorer-v1.0.0/Module-Restorer.zip",
+                         "sha256":  "d10609a6bc51c9778484269e4ad8130019dedb9ca78389f9746a041e9219e274",
+                         "size":  41683,
+                         "art":  {
+                                     "logo":  "art/module-restorer/desktop_logo.png"
+                                 }
+                     },
+                     {
+                         "id":  "script-engine",
+                         "name":  "Script Engine",
+                         "description":  "Run Codex scripts and watch their output, without freezing the desktop.",
+                         "version":  "1.0.0",
+                         "author":  "ZeroC0deT1me",
+                         "category":  "Developer Tool",
+                         "path":  "desktop/container/applications/Script Engine",
+                         "url":  "script-engine-v1.0.0/Script-Engine.zip",
+                         "sha256":  "98ad402b8ddc3a327744db1752caa20b5e59152769f47ca694835f113f334c3f",
+                         "size":  40566,
+                         "art":  {
+                                     "logo":  "art/script-engine/desktop_logo.png"
+                                 }
                      }
                  ],
     "bundles":  [
