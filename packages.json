@@ -39,13 +39,13 @@
                          "name":  "Meridian",
                          "tagline":  "Triton\u0027s browser and web runtime, built on Chromium.",
                          "description":  "Meridian is Triton\u0027s Chromium-based browser and web runtime. Built on **JCEF** (Java Chromium Embedded Framework), it renders the modern web inside Echelon without depending on an outside browser.\n\nMeridian doesn\u0027t only show pages. Web interfaces and Progressive Web Apps run as first-class Echelon apps: a PWA or self-hosted web UI opens in its own Meridian window, sits on the desktop as a tile, and behaves like any other Triton program.\n\n## Selenium integration\n* **Scripting:** inject and run scripts against loaded pages to customize, extend, or connect web content to Triton.\n* **Automation:** drive pages programmatically for navigation, form filling, data extraction, and repeatable workflows.\n* **Web apps as Triton apps:** wrap web interfaces and PWAs so they launch, dock, and run inside Echelon.\n\nFormerly ChromeSD. Meridian is the bridge between Triton and the web.",
-                         "version":  "1.1.5",
+                         "version":  "1.1.6",
                          "author":  "ZeroC0deT1me",
                          "category":  "Browser",
                          "path":  "desktop/container/applications/Meridian",
-                         "url":  "meridian-v1.1.5/Meridian.zip",
-                         "sha256":  "389f5e326729b6537d7ba8b3ec043e887f516cbaf2f4ea0f69fcc9e3d0a73552",
-                         "size":  6718421,
+                         "url":  "meridian-v1.1.6/Meridian.zip",
+                         "sha256":  "2cfca3df010226ed0dc783a1b8603c051a56705d9366f12e00e83b5b9c985dda",
+                         "size":  6757173,
                          "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/meridian/desktop_logo.png",
@@ -439,13 +439,13 @@
                          "id":  "transfer",
                          "name":  "Transfer",
                          "description":  "Move Triton between this computer and drives: PortSync with marked drives, review files staged from a drive, or duplicate the whole install onto one.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Tool",
                          "path":  "desktop/container/applications/Transfer",
-                         "url":  "transfer-v1.0.0/Transfer.zip",
-                         "sha256":  "e84386aa3486e4e9fe72ec680e2938b778785541d3b3ae899e84c1557e343b92",
-                         "size":  56279,
+                         "url":  "transfer-v1.0.1/Transfer.zip",
+                         "sha256":  "127595c696d0877a9b169c8083f2a149eeadb499213dd8f11e788080801c5e71",
+                         "size":  56654,
                          "art":  {
                                      "logo":  "art/transfer/desktop_logo.png"
                                  }
@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.3",
+                         "version":  "1.0.4",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.3/Triton-Store.zip",
-                         "sha256":  "f86208a3f3b411f7c7ec0bdab5dfdcb95bb39cab6913874f4a4d881ea71c05d0",
-                         "size":  180847,
+                         "url":  "triton-store-v1.0.4/Triton-Store.zip",
+                         "sha256":  "f8db628bfb2d507efaf098ed45f83d53438d86d84089f07dbadc5b0a77e0c368",
+                         "size":  182130,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -559,13 +559,14 @@
                          "id":  "troy",
                          "name":  "Troy",
                          "description":  "Troy\u0027s chat page in Meridian. Pick Troy in the model menu and he answers like he does by voice, running his skills (volume, apps and the rest) and speaking the reply, or pick the local Qwen model for a free chat on this computer. The first open sets up Qwen inside Triton\u0027s folder; after that it opens right away.",
-                         "version":  "1.0.1",
+                         "version":  "1.0.2",
                          "author":  "ZeroC0deT1me",
                          "category":  "Meridian Application",
                          "path":  "desktop/container/applications/Troy",
-                         "url":  "troy-v1.0.1/Troy.zip",
-                         "sha256":  "f6b5a614086db9c295d6e28d9a1450a3b9c569b4875d582f3f9f1364878de939",
-                         "size":  40401,
+                         "url":  "troy-v1.0.2/Troy.zip",
+                         "sha256":  "7202dff2dea91beedc6d6a8a739e6e4a40889995b08cc4bd7054d6b3eaed5e8e",
+                         "size":  41233,
+                         "triton.min":  "p155-b8",
                          "art":  {
                                      "logo":  "art/troy/desktop_logo.png"
                                  },
@@ -573,6 +574,20 @@
                                           {
                                               "id":  "meridian",
                                               "min":  "1.0.0"
+                                          }
+                                      ],
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.1",
+                                              "url":  "troy-v1.0.1/Troy.zip",
+                                              "sha256":  "f6b5a614086db9c295d6e28d9a1450a3b9c569b4875d582f3f9f1364878de939",
+                                              "size":  40401,
+                                              "requires":  [
+                                                               {
+                                                                   "id":  "meridian",
+                                                                   "min":  "1.0.0"
+                                                               }
+                                                           ]
                                           }
                                       ]
                      },
@@ -702,13 +717,13 @@
                          "id":  "weather",
                          "name":  "Weather",
                          "description":  "Local weather at a glance: the forecast, rain, wind, humidity and air quality (PM2.5). Opens on the last report straight away, then refreshes. Troy and Luca can open it on any place you ask about. Data from Open-Meteo.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Weather",
-                         "url":  "weather-v1.0.0/Weather.zip",
-                         "sha256":  "0f20981645b78d74caf1ad1e7c0b75a80cccdd2f08f92e85bef3af3fc4455569",
-                         "size":  36533,
+                         "url":  "weather-v1.0.1/Weather.zip",
+                         "sha256":  "586f8058525f8d8d43694f8a2ef672ee893e5ccfa5bdb34e056d64fad6f0f0eb",
+                         "size":  38821,
                          "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/weather/desktop_logo.png"
@@ -718,16 +733,28 @@
                          "id":  "module-restorer",
                          "name":  "Module Restorer",
                          "description":  "Browse the storage bin and put archived apps back where they were.",
-                         "version":  "1.0.0",
+                         "version":  "1.0.1",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Tool",
                          "path":  "desktop/container/applications/Module Restorer",
-                         "url":  "module-restorer-v1.0.0/Module-Restorer.zip",
-                         "sha256":  "d10609a6bc51c9778484269e4ad8130019dedb9ca78389f9746a041e9219e274",
-                         "size":  41683,
+                         "url":  "module-restorer-v1.0.1/Module-Restorer.zip",
+                         "sha256":  "5915d39822d7a3d1dd72b38c5e0a4c591faeeb101ac73c0b0964b8686ebdb7a5",
+                         "size":  39940,
+                         "triton.min":  "p156-b1",
                          "art":  {
                                      "logo":  "art/module-restorer/desktop_logo.png"
-                                 }
+                                 },
+                         "versions":  [
+                                          {
+                                              "version":  "1.0.0",
+                                              "url":  "module-restorer-v1.0.0/Module-Restorer.zip",
+                                              "sha256":  "d10609a6bc51c9778484269e4ad8130019dedb9ca78389f9746a041e9219e274",
+                                              "size":  41683,
+                                              "requires":  [
+
+                                                           ]
+                                          }
+                                      ]
                      },
                      {
                          "id":  "script-engine",
@@ -742,6 +769,22 @@
                          "size":  40566,
                          "art":  {
                                      "logo":  "art/script-engine/desktop_logo.png"
+                                 }
+                     },
+                     {
+                         "id":  "tutorial",
+                         "name":  "Tutorial",
+                         "description":  "A guided tour of Triton for new users. Luca walks you through the desktop, the Launcher Dock, customization and appearance one step at a time, and points out each button as he names it. A search tutorial (ask how to do something and be shown) is coming.",
+                         "version":  "1.0.0",
+                         "author":  "ZeroC0deT1me",
+                         "category":  "Application",
+                         "path":  "desktop/container/applications/Tutorial",
+                         "url":  "tutorial-v1.0.0/Tutorial.zip",
+                         "sha256":  "3563ff50f305224e1302529c9ca3240d6b99c9cd016b609c7292d78af8180864",
+                         "size":  22799,
+                         "triton.min":  "p156-b1",
+                         "art":  {
+                                     "logo":  "art/tutorial/desktop_logo.png"
                                  }
                      }
                  ],
