@@ -958,6 +958,29 @@
                     "art/lite-widget-unlock/1.jpg"
                 ]
             }
+        },
+        {
+            "id": "postcard-shadow",
+            "name": "Postcard Shadow",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Skin Mod",
+            "tagline": "Change the drop shadow of the Postcard skin",
+            "description": "A skin mod for the Postcard skin. It lets you change the solid drop shadow and outline that Postcard draws around windows and menus.\n\n## What you can change\n\n* **Distance:** how far the shadow falls.\n* **Outline:** how thick the outline is.\n* **Color:** Auto follows light and dark mode, Accent uses your accent color, and Custom is any color you pick.\n* **Shadow on:** windows, menus or both.\n\nA small preview shows the result as you change it. Reset to default brings back Postcard's own shadow.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Postcard skin under Settings > Appearance > Skin.\n* The Postcard Shadow section is on the same Appearance page. It only shows while Postcard is your skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 2 or newer.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex, then restart Triton. Postcard goes back to its own shadow.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Postcard Shadow.jar",
+            "url": "postcard-shadow-v1.0.0/Postcard-Shadow.jar",
+            "sha256": "a70421af080de11f7d6f2f268683e57edb184863a1a32df183a0e2fee666a763",
+            "size": 14075,
+            "triton.min": "p156-b2",
+            "art": {
+                "banner": "art/postcard-shadow/banner.jpg",
+                "logo": "art/postcard-shadow/desktop_logo.png",
+                "screenshots": [
+                    "art/postcard-shadow/1.jpg",
+                    "art/postcard-shadow/2.png"
+                ]
+            }
         }
     ],
     "skills": [
