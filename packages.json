@@ -424,13 +424,13 @@
                          "id":  "package-manager",
                          "name":  "Package Manager",
                          "description":  "The Triton app store: browse the triton-package catalogue, then install, update and remove apps. Triton keeps it up to date on its own.",
-                         "version":  "1.0.4",
+                         "version":  "1.0.5",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Package Manager",
-                         "url":  "package-manager-v1.0.4/Package-Manager.zip",
-                         "sha256":  "b67af3f8f561bf9dfd01aa47d14557a8f6b1b4d23146178564e45d94c4a46152",
-                         "size":  476469,
+                         "url":  "package-manager-v1.0.5/Package-Manager.zip",
+                         "sha256":  "8ccb6d1032cd3d989f13e3a5bbc9f064eff284d3d58968964817591fb0d53a85",
+                         "size":  481441,
                          "art":  {
                                      "logo":  "art/package-manager/desktop_logo.png"
                                  }
