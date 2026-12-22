@@ -936,6 +936,28 @@
                     "art/unlock-win95-dynamic-wallpaper/1.jpg"
                 ]
             }
+        },
+        {
+            "id": "lite-widget-unlock",
+            "name": "WidgetUnlock",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "System Mod",
+            "tagline": "Run Weather and Luca on the Desktop Lite profile",
+            "description": "A system mod that lets the Desktop Lite profile start additional widgets, such as Weather and Luca, which are normally disabled in Lite.\n\n**Note:** CPU and RAM usage will increase.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Start the Desktop Lite profile. Weather and Luca start with it.\n* Show or hide them under Settings > Widgets. A widget you hid earlier stays hidden until you show it.\n\nEverything else Lite leaves out stays off. Other boot profiles are not changed.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Profile:** Desktop Lite. The mod does nothing on other profiles.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex, then restart Triton.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Lite - WidgetUnlock.jar",
+            "url": "lite-widget-unlock-v1.0.0/Lite-WidgetUnlock.jar",
+            "sha256": "7ce3d1fa466135994fbfbcb4b365ac671d75aa3f80e831649ba8d453312d6252",
+            "size": 3397,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/lite-widget-unlock/banner.jpg",
+                "logo": "art/lite-widget-unlock/desktop_logo.png",
+                "screenshots": [
+                    "art/lite-widget-unlock/1.jpg"
+                ]
+            }
         }
     ],
     "widgets": [
