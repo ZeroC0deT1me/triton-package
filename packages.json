@@ -909,6 +909,33 @@
                     "art/unlock-win95-skin/1.jpg"
                 ]
             }
+        },
+        {
+            "id": "unlock-win95-dynamic-wallpaper",
+            "name": "Unlock Win95 Dynamic Wallpaper",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Display Mod",
+            "tagline": "Use the Dynamic Wallpaper Engine with the Win95 skin",
+            "description": "A mod that unlocks the Dynamic Wallpaper Engine while you use the Win95 skin. Without it, Win95 shows a flat desktop color and the engine is paused.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n* Turn your wallpaper on under Settings > Subordinate > Desktop > Dynamic Wallpaper Engine.\n\nA screen set to a static background keeps the flat color.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Unlock Win95 Skin:** the store installs it with this plugin if you don't have it yet.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex. The flat color comes back and your wallpaper settings are kept.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Unlock Win95 Dynamic Wallpaper.jar",
+            "url": "unlock-win95-dynamic-wallpaper-v1.0.0/Unlock-Win95-Dynamic-Wallpaper.jar",
+            "sha256": "312daf8f20c90d454a31fd6a2c4d9923f53706112fa32ef8659809855814c4db",
+            "size": 1778,
+            "triton.min": "p156-b1",
+            "requires": [
+                {
+                    "id": "unlock-win95-skin"
+                }
+            ],
+            "art": {
+                "banner": "art/unlock-win95-dynamic-wallpaper/banner.jpg",
+                "logo": "art/unlock-win95-dynamic-wallpaper/desktop_logo.png",
+                "screenshots": [
+                    "art/unlock-win95-dynamic-wallpaper/1.jpg"
+                ]
+            }
         }
     ]
 }
