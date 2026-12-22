@@ -937,5 +937,29 @@
                 ]
             }
         }
+    ],
+    "widgets": [
+        {
+            "id": "digital-clock",
+            "name": "Digital Clock",
+            "version": "1.5.3",
+            "author": "ZeroC0deT1me",
+            "category": "Clock",
+            "tagline": "A large lock-screen style clock for your desktop",
+            "description": "A large lock-screen style clock for your desktop, with the date on its own line.\n\n## Make it yours\n\nRight-click the clock to change it:\n\n* **Date:** above the time, below it, or hidden.\n* **Hours:** follow Triton's time setting, or always 12-hour or 24-hour.\n* **Seconds:** on or off.\n* **Digits:** stencil or solid.\n* **Background:** transparent or a dark panel.\n* **Colour:** white, or matching your Triton theme.\n* **Hide Time in Dock:** hides the dock's own clock while this one is on the desktop.\n* **Move Clock Behind Icons:** draws the clock on the wallpaper, under your icons.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer. New Triton installs already include this widget.",
+            "updated": "2026-12-22",
+            "path": "desktop/modular-addon/digital-clock.jar",
+            "url": "digital-clock-v1.5.3/digital-clock.jar",
+            "sha256": "65cdc2b2792a579b119a4e544f57262fa965ad9899124359df5de514e12fce43",
+            "size": 37603,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/digital-clock/banner.png",
+                "logo": "art/digital-clock/desktop_logo.png",
+                "screenshots": [
+                    "art/digital-clock/1.jpg"
+                ]
+            }
+        }
     ]
 }
