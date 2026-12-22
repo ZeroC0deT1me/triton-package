@@ -424,13 +424,13 @@
                          "id":  "package-manager",
                          "name":  "Package Manager",
                          "description":  "The Triton app store: browse the triton-package catalogue, then install, update and remove apps. Triton keeps it up to date on its own.",
-                         "version":  "1.0.3",
+                         "version":  "1.0.4",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Package Manager",
-                         "url":  "package-manager-v1.0.3/Package-Manager.zip",
-                         "sha256":  "659a590b5b9cf6db3744376d418af7ddc676772f1574d752368bad415aec9ea2",
-                         "size":  471736,
+                         "url":  "package-manager-v1.0.4/Package-Manager.zip",
+                         "sha256":  "b67af3f8f561bf9dfd01aa47d14557a8f6b1b4d23146178564e45d94c4a46152",
+                         "size":  476469,
                          "art":  {
                                      "logo":  "art/package-manager/desktop_logo.png"
                                  }
@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.5",
+                         "version":  "1.0.6",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.5/Triton-Store.zip",
-                         "sha256":  "b10e7636e9eff0c4619ba84180d3ae7b5aeafc7b9d140fbe2f869d8037bda876",
-                         "size":  187891,
+                         "url":  "triton-store-v1.0.6/Triton-Store.zip",
+                         "sha256":  "6df24a1301735ae3683416eab21e32b9258e316602fc8cc23f0ac0909bf548bb",
+                         "size":  188779,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
