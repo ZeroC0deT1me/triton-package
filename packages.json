@@ -806,5 +806,32 @@
                                      "jd-gui"
                                  ]
                     }
+                ],
+    "plugins":  [
+        {
+            "id": "firewatch-wallpaper-pack",
+            "name": "Firewatch wallpaper",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Background Addon",
+            "tagline": "3 screens compatible",
+            "description": "Firewatch wallpaper (3 screens compatible).\n\n## Requirements\n\nRequired DynamicWallpaperEngine (Triton Prototype 156 & Pre-Release (1222B) or above).\n\n## Credits\n\nCreator does not own Firewatch game and the wallpaper is not affiliated.\n\nOriginal by u/Giddo2 (https://www.reddit.com/user/Giddo2/)",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/firewatch_wallpaper_pack.jar",
+            "url": "firewatch-wallpaper-pack-v1.0.0/firewatch_wallpaper_pack.jar",
+            "sha256": "e3d3c80e65e93aceccc0c23a5bc13a0bdc1134c39a595dd6f5b3f64e39bd5474",
+            "size": 1110101,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/firewatch-wallpaper-pack/banner.png",
+                "logo": "art/firewatch-wallpaper-pack/desktop_logo.png",
+                "screenshots": [
+                    "art/firewatch-wallpaper-pack/1.jpg",
+                    "art/firewatch-wallpaper-pack/2.jpg",
+                    "art/firewatch-wallpaper-pack/3.jpg",
+                    "art/firewatch-wallpaper-pack/4.jpg"
                 ]
+            }
+        }
+    ]
 }
