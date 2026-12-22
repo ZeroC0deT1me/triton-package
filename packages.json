@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.8",
+                         "version":  "1.0.9",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.8/Triton-Store.zip",
-                         "sha256":  "5361111d0535e94063a4869967eb4e1cc0b3fe05045b5d631aacd1a16f976ddb",
-                         "size":  196144,
+                         "url":  "triton-store-v1.0.9/Triton-Store.zip",
+                         "sha256":  "762012ede4d2a8a574642a0803e2f98c8d027c2e87c2dcdd4e6a5df4dd125058",
+                         "size":  217270,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -956,6 +956,40 @@
                 "logo": "art/lite-widget-unlock/desktop_logo.png",
                 "screenshots": [
                     "art/lite-widget-unlock/1.jpg"
+                ]
+            }
+        }
+    ],
+    "mods": [
+        {
+            "id": "triton-store-win95",
+            "name": "Win95 Skin for Triton Store",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Skin",
+            "tagline": "Makes the Triton Store follow the Win95 skin",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-22",
+            "app": "triton-store",
+            "appVersions": [
+                "1.0.9"
+            ],
+            "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
+            "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
+            "size": 14762,
+            "triton.min": "p156-b1",
+            "requires": [
+                {
+                    "id": "unlock-win95-skin"
+                }
+            ],
+            "art": {
+                "banner": "art/triton-store-win95/banner.jpg",
+                "logo": "art/triton-store-win95/desktop_logo.png",
+                "screenshots": [
+                    "art/triton-store-win95/1.png",
+                    "art/triton-store-win95/2.png",
+                    "art/triton-store-win95/3.png"
                 ]
             }
         }
