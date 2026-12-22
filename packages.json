@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.10",
+                         "version":  "1.0.11",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.10/Triton-Store.zip",
-                         "sha256":  "3cb407f8b4af183b6cb3364a5d2885f934c6f9268c7a8fd79096e257117bb481",
-                         "size":  227731,
+                         "url":  "triton-store-v1.0.11/Triton-Store.zip",
+                         "sha256":  "1938625ba3675226c23966d3dfcc3291755edbeb8b98e449744d564bfec24d65",
+                         "size":  232179,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -1088,6 +1088,117 @@
                 "banner": "art/reply-language-skill/banner.jpg",
                 "logo": "art/reply-language-skill/desktop_logo.png"
             }
+        },
+        {
+            "id": "app-window-skill",
+            "name": "App windows by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Desktop",
+            "tagline": "Ask Troy to open, close and move apps",
+            "description": "Lets Troy open your Triton apps and look after their windows: close, minimize, maximize, restore, bring to the front, or move to another screen.\n\n## What you can say\n\n* \"Troy, open the terminal.\"\n* \"Troy, close the folder explorer.\"\n* \"Troy, maximize Proteus.\"\n* \"Troy, move the terminal to the other screen.\"\n\nIf an app is already open, Troy asks whether to bring it to the front or open another. If several names are close to what you said, he asks which one you mean.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "app.window"
+            ],
+            "files": [
+                "skills/core/desktop/AppWindowSkill.java",
+                "skills/core/desktop/AppLaunchBridge.java",
+                "skills/core/desktop/RunningApps.java",
+                "skills/core/desktop/ScreenTargets.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "shared": [
+                "skills/core/desktop/RunningApps.java",
+                "skills/core/desktop/ScreenTargets.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "url": "app-window-skill-v1.0.0/app-window-skill.zip",
+            "sha256": "f384de1adb898d46696a81552db225eb914c1bb256baa0e3c0c4d217440f4661",
+            "size": 14197,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/app-window-skill/banner.jpg",
+                "logo": "art/app-window-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "window-place-skill",
+            "name": "Window layout by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Desktop",
+            "tagline": "Ask Troy to tidy your windows",
+            "description": "Lets Troy arrange your Triton windows so they don't overlap, open an app on the screen you choose, and tell you what is on each screen.\n\n## What you can say\n\n* \"Troy, tidy up my windows.\"\n* \"Troy, open the terminal on my second screen.\"\n* \"Troy, what's on my right monitor?\"\n\nTidying keeps every window on the screen it is on. Maximized and minimized windows stay as they are.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **App windows by voice:** the store installs it with this skill if you don't have it yet.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "window.place"
+            ],
+            "files": [
+                "skills/core/desktop/WindowPlacementSkill.java",
+                "skills/core/desktop/RunningApps.java",
+                "skills/core/desktop/ScreenTargets.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "shared": [
+                "skills/core/desktop/RunningApps.java",
+                "skills/core/desktop/ScreenTargets.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "url": "window-place-skill-v1.0.0/window-place-skill.zip",
+            "sha256": "fc68d7b0c6630eaf4359b0303988f615b5d8f11b231d3f0c78d79ac8eb407c1d",
+            "size": 12872,
+            "triton.min": "p156-b1",
+            "requires": [
+                {
+                    "id": "app-window-skill"
+                }
+            ],
+            "art": {
+                "banner": "art/window-place-skill/banner.jpg",
+                "logo": "art/window-place-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "widget-skill",
+            "name": "Widgets by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Desktop",
+            "tagline": "Ask Troy to show or hide desktop widgets",
+            "description": "Lets Troy put widgets on your desktop, take them off, and tell you which ones you have.\n\n## What you can say\n\n* \"Troy, enable the desktop clock.\"\n* \"Troy, hide the module visualizer.\"\n* \"Troy, which widgets do I have?\"\n\nWhat you turn on or off stays that way after a restart. If several names are close to what you said, Troy asks which one you mean.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "desktop.widget"
+            ],
+            "files": [
+                "skills/core/desktop/WidgetSkill.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "shared": [
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "url": "widget-skill-v1.0.0/widget-skill.zip",
+            "sha256": "ab5091b2ffd66be576436c3aef62aec740e757456ff3e55246ae4e2517689b1e",
+            "size": 6463,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/widget-skill/banner.jpg",
+                "logo": "art/widget-skill/desktop_logo.png"
+            }
+        }
+    ],
+    "skillPacks": [
+        {
+            "id": "desktop-skills",
+            "name": "Desktop Skills",
+            "category": "Desktop",
+            "tagline": "Let Troy open apps, arrange windows and manage widgets",
+            "include": [
+                "app-window-skill",
+                "window-place-skill",
+                "widget-skill"
+            ]
         }
     ],
     "mods": [
@@ -1098,10 +1209,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 or 1.0.10.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.11.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
