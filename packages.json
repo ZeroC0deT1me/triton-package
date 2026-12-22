@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.7",
+                         "version":  "1.0.8",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.7/Triton-Store.zip",
-                         "sha256":  "7430ec980b8d23b9d79821a570cb4a25a2fd531d582c77f7438216206a1d3125",
-                         "size":  189109,
+                         "url":  "triton-store-v1.0.8/Triton-Store.zip",
+                         "sha256":  "5361111d0535e94063a4869967eb4e1cc0b3fe05045b5d631aacd1a16f976ddb",
+                         "size":  196144,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
