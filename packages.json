@@ -469,13 +469,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.9",
+                         "version":  "1.0.10",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.9/Triton-Store.zip",
-                         "sha256":  "762012ede4d2a8a574642a0803e2f98c8d027c2e87c2dcdd4e6a5df4dd125058",
-                         "size":  217270,
+                         "url":  "triton-store-v1.0.10/Triton-Store.zip",
+                         "sha256":  "3cb407f8b4af183b6cb3364a5d2885f934c6f9268c7a8fd79096e257117bb481",
+                         "size":  227731,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -960,6 +960,136 @@
             }
         }
     ],
+    "skills": [
+        {
+            "id": "volume-skill",
+            "name": "Volume by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Sound",
+            "tagline": "Ask Troy to change or mute the volume",
+            "description": "Lets Troy change the volume in Triton, for everything or for one app.\n\n## What you can say\n\n* \"Troy, turn the volume down.\"\n* \"Troy, set the volume to 40.\"\n* \"Troy, set Chrome to 22 percent.\"\n* \"Troy, mute the TTS.\"\n\nUp and down move in steps of 10 percent. An app can only be changed by name while it has its own volume channel in Triton.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "audio.volume"
+            ],
+            "files": [
+                "skills/core/VolumeSkill.java"
+            ],
+            "url": "volume-skill-v1.0.0/volume-skill.zip",
+            "sha256": "85609163d44f8cc50ef07be5bcabe5f1abb94c77adb5ad8a2a76ee212fadca60",
+            "size": 3388,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/volume-skill/banner.jpg",
+                "logo": "art/volume-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "display-mode-skill",
+            "name": "Display mode by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Desktop",
+            "tagline": "Ask Troy to switch the display mode",
+            "description": "Lets Troy switch between Triton's display modes: Desktop, Lens, Super Interactive, Clock and Alpha Instance.\n\n## What you can say\n\n* \"Troy, switch to lens mode.\"\n* \"Troy, clock mode on monitor 2.\"\n* \"Troy, go back to desktop.\"\n\nLens hides the desktop. Ask for desktop mode or press Esc to get back.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "display.mode"
+            ],
+            "files": [
+                "skills/core/DisplayModeSkill.java"
+            ],
+            "url": "display-mode-skill-v1.0.0/display-mode-skill.zip",
+            "sha256": "704d43008af74b154a80b634ad00f45749d63453d21243c009b1abf56a94ab8b",
+            "size": 2337,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/display-mode-skill/banner.jpg",
+                "logo": "art/display-mode-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "wifi-skill",
+            "name": "Wi-Fi by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Connectivity",
+            "tagline": "Ask Troy to manage your Wi-Fi",
+            "description": "Lets Troy turn Wi-Fi on or off, list the networks nearby, and connect or disconnect.\n\n## What you can say\n\n* \"Troy, turn on Wi-Fi.\"\n* \"Troy, which networks are there?\"\n* \"Troy, connect to the home network.\"\n\nIf several names are close to what you said, Troy asks which one you mean.\n\n**Passwords:** if a network needs one, Troy asks for it, and what you answer is handled like anything else you say to him. To avoid that, connect to the network once in your system settings first.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "net.wifi"
+            ],
+            "files": [
+                "skills/core/connectivity/WifiSkill.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "shared": [
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "url": "wifi-skill-v1.0.0/wifi-skill.zip",
+            "sha256": "9e239c37abb120dc6b2b22596c1b64580fe9460082a9d90f393aff223fc65c4c",
+            "size": 5335,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/wifi-skill/banner.jpg",
+                "logo": "art/wifi-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "bluetooth-skill",
+            "name": "Bluetooth by voice",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Connectivity",
+            "tagline": "Ask Troy to manage Bluetooth",
+            "description": "Lets Troy turn Bluetooth on or off and tell you which devices are paired and connected. On Mac and Linux he can also connect and disconnect paired devices.\n\n## What you can say\n\n* \"Troy, turn on Bluetooth.\"\n* \"Troy, what's connected?\"\n* \"Troy, connect my speaker.\" (Mac and Linux)\n\n**Windows:** connecting and disconnecting devices isn't available. Use the Bluetooth menu in Windows for that.\n\nPair new devices in your system settings first.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "net.bluetooth"
+            ],
+            "files": [
+                "skills/core/connectivity/BluetoothSkill.java",
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "shared": [
+                "skills/core/util/FuzzyPick.java"
+            ],
+            "url": "bluetooth-skill-v1.0.0/bluetooth-skill.zip",
+            "sha256": "1922c9c42dec4b12182f2f1040976d4d6256d0cca0c6544f1375e039a5d0b0e3",
+            "size": 5272,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/bluetooth-skill/banner.jpg",
+                "logo": "art/bluetooth-skill/desktop_logo.png"
+            }
+        },
+        {
+            "id": "reply-language-skill",
+            "name": "Reply language",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Language",
+            "tagline": "Choose the language Troy answers in",
+            "description": "Lets you pick the language Troy replies in from now on, or have him match the language you speak.\n\n## What you can say\n\n* \"Troy, reply in German from now on.\"\n* \"Troy, switch back to English.\"\n* \"Troy, match my language.\"\n\nIf no voice is installed for that language, Troy still replies in it, using the default voice with approximate pronunciation.\n\nMany Triton versions already come with this skill. If yours does, the store shows it as \"Not from the store\" and leaves it as it is.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here. No restart needed.",
+            "updated": "2026-12-22",
+            "skillIds": [
+                "speech.reply_language"
+            ],
+            "files": [
+                "skills/core/ReplyLanguageSkill.java"
+            ],
+            "url": "reply-language-skill-v1.0.0/reply-language-skill.zip",
+            "sha256": "d67dd48470364617d76a35de6431e951d4225f3addcb21b778c1bc4a8d4d406e",
+            "size": 1925,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/reply-language-skill/banner.jpg",
+                "logo": "art/reply-language-skill/desktop_logo.png"
+            }
+        }
+    ],
     "mods": [
         {
             "id": "triton-store-win95",
@@ -968,12 +1098,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 or 1.0.10.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": [
-                "1.0.9"
-            ],
+            "appVersions": ["1.0.9", "1.0.10"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
