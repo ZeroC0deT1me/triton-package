@@ -981,6 +981,25 @@
                     "art/postcard-shadow/2.png"
                 ]
             }
+        },
+        {
+            "id": "skill-mcp-pack",
+            "name": "Skill MCP Pack",
+            "version": "1.1.0",
+            "author": "ZeroC0deT1me",
+            "category": "MCP Server",
+            "tagline": "Let Claude Code and other AI apps use Troy's skills",
+            "description": "Lets Claude Code and other programs that use MCP run Triton's skills on this PC. You choose which skills they get.\n\n## What it does\n\n* Adds an MCP server to Triton, at /mcp/skills on Troy's local address. Only this PC can reach it, not phones or other computers.\n* Starts with skills that only look something up, such as weather and Triton's self check.\n* Gives you a list of Troy's skills to tick. Changes are saved at once, and connected programs are told.\n* Never shares skills for files, security, settings or power, whatever you tick.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Open Settings > Extensions > Skills MCP Server > Configure and tick the skills to share.\n* For Claude Code, ask Troy about \"Claude skills\". Troy can offer to connect it.\n\n## Good to know\n\n* Any MCP program running on this PC can use the skills you tick. Share only what you are happy for them to run: lights, calls and the browser change things.\n* Every call goes through Sentinel, Triton's security layer. It may refuse one or ask you first.\n\nSome Triton versions already come with this plugin. Installing it here is safe: Triton runs this copy, and you keep your ticks.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## Removing it\n\nUninstall it here and restart Triton. If your Triton came with its own copy, that one takes over again. To stop sharing completely, switch off Skills MCP Server in Settings > Extensions.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Skill MCP Pack.jar",
+            "url": "skill-mcp-pack-v1.1.0/Skill-MCP-Pack.jar",
+            "sha256": "da4f2066dca90b8e8132ef795fb70bdfe34141d1d264bf8872f086dcaddb5a94",
+            "size": 26232,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/skill-mcp-pack/banner.jpg",
+                "logo": "art/skill-mcp-pack/desktop_logo.png"
+            }
         }
     ],
     "skills": [
