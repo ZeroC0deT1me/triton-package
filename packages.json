@@ -887,6 +887,28 @@
                     "art/bloom-street-people-1/4.jpg"
                 ]
             }
+        },
+        {
+            "id": "unlock-win95-skin",
+            "name": "Unlock Win95 Skin",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Theme",
+            "tagline": "Adds the Win95 skin to Settings > Appearance > Skin",
+            "description": "Unlocks the Win95 skin: grey bevelled windows, a taskbar with a Start button, a Start menu and pixel icons across the Triton desktop.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Open Settings > Appearance > Skin.\n* Choose Win95.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Already have the skin?** Some earlier Prototype 156 builds list it without this plugin, as \"Windows 95\". It changes nothing there.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex. The desktop goes back to the Modern skin. Your choice is kept, so Win95 returns if you install it again.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Unlock Win95 Skin.jar",
+            "url": "unlock-win95-skin-v1.0.0/Unlock-Win95-Skin.jar",
+            "sha256": "65ddacf757fb6075c321953c635735b485fd0a7ece793fc6b5bcb9e139f706d1",
+            "size": 1645,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/unlock-win95-skin/banner.jpg",
+                "logo": "art/unlock-win95-skin/desktop_logo.png",
+                "screenshots": [
+                    "art/unlock-win95-skin/1.jpg"
+                ]
+            }
         }
     ]
 }
