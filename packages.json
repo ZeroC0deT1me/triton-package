@@ -832,6 +832,31 @@
                     "art/firewatch-wallpaper-pack/4.jpg"
                 ]
             }
+        },
+        {
+            "id": "dusk-station-fix",
+            "name": "(Legacy) Dusk Station Fix",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Background Addon",
+            "tagline": "Sharper Dusk Station wallpapers for older Triton versions",
+            "description": "Replaces the low resolution Dusk Station wallpapers on older Triton versions with sharper ones, on all three screens.\n\n## Requirements\n\n* **Triton:** Prototype 155 Build 6 or newer.\n* **Dusk Station:** must already be installed. Any Triton version with the existing low resolution Dusk Station can apply this. Versions without Dusk Station are not supported.\n\nTriton versions that already have the sharper art don't need it; it does nothing there. Your own pictures are never replaced.\n\n## Removing it\n\nSwitch the plugin off in Vortex first, then uninstall it here. Uninstalling alone leaves the sharper pictures in place.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/dusk_station_fix.jar",
+            "url": "dusk-station-fix-v1.0.0/dusk_station_fix.jar",
+            "sha256": "625555ac92f30c528461688af623bb42c52e67ad9d0cbd59b1910f42ca964742",
+            "size": 891045,
+            "triton.min": "p155-b6",
+            "art": {
+                "banner": "art/dusk-station-fix/banner.png",
+                "logo": "art/dusk-station-fix/desktop_logo.png",
+                "screenshots": [
+                    "art/dusk-station-fix/1.jpg",
+                    "art/dusk-station-fix/2.jpg",
+                    "art/dusk-station-fix/3.jpg",
+                    "art/dusk-station-fix/4.jpg"
+                ]
+            }
         }
     ]
 }
