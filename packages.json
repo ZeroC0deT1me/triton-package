@@ -1000,6 +1000,29 @@
                 "banner": "art/skill-mcp-pack/banner.jpg",
                 "logo": "art/skill-mcp-pack/desktop_logo.png"
             }
+        },
+        {
+            "id": "no-setting-transition",
+            "name": "No Setting Transition Effect",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Accessibility",
+            "tagline": "Turn off motion in Settings, for anti motion sickness",
+            "description": "Adds an option to Settings that stops its pages from moving. It is for anyone who gets motion sick from sliding and fading screens, or just prefers things to stay still.\n\n## What changes when it is on\n\n* Pages change at once, with no fading or sliding.\n* The section list jumps to its place instead of gliding.\n* The sidebar and folding cards open straight away.\n* A setting you jump to gets a steady outline instead of a flash.\n\nIt only affects the Settings window. Apps and the desktop keep their own effects.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Open Settings > Accessibility > Anti motion sickness.\n* Tick No Setting Transition Effect. It has an Add-ons badge. Enable all turns it on too.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 2 or newer.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex, then restart Triton. The effects come back.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/No Setting Transition Effect.jar",
+            "url": "no-setting-transition-v1.0.0/No-Setting-Transition-Effect.jar",
+            "sha256": "8c2374ce0297fa0248798bb7a768f953cc1dbb5f2e8ad844266e1e34f793c25c",
+            "size": 2675,
+            "triton.min": "p156-b2",
+            "art": {
+                "banner": "art/no-setting-transition/banner.jpg",
+                "logo": "art/no-setting-transition/desktop_logo.png",
+                "screenshots": [
+                    "art/no-setting-transition/1.png",
+                    "art/no-setting-transition/2.png"
+                ]
+            }
         }
     ],
     "skills": [
