@@ -858,6 +858,31 @@
                     "art/dusk-station-fix/4.jpg"
                 ]
             }
+        },
+        {
+            "id": "bloom-street-people-1",
+            "name": "Bloom: Street People (Part 1)",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Background Addon",
+            "tagline": "Adds people to the Bloom wallpaper: Deon and Luca move into the neighborhood",
+            "description": "An addon for The Bloom, the live street wallpaper in the Dynamic Wallpaper Engine. The background stays the same; this adds people who live in the neighborhood. They walk past, stop to stretch or wave, come home and head out through the front door, and sometimes meet on the sidewalk.\n\n## Who moves in\n\n* **Deon:** the one in the blue and orange outfit.\n* **Luca:** a wolf boy, in 2 variants. One lives on the street like Deon, the other goes out running in the early morning and evening.\n\n## Notice: heavy to render\n\nThe Bloom is a heavy render and needs a higher-end GPU. Each additional character adds more load to rendering.\n\n## Requirements\n\n* **Triton:** Prototype 156 (1221) or newer.\n* **Background:** The Bloom, set as your wallpaper. This is an addon to that existing background, not a new wallpaper.\n* **Mac:** The Bloom is a still picture there, so people don't appear.\n\n## Settings\n\nRestart Triton after installing. Then open Settings > Appearance > the scene's settings > People to choose how often someone appears, or to send someone out right away.",
+            "updated": "2026-12-22",
+            "path": "vortex-module/system/Street people - part 1.jar",
+            "url": "bloom-street-people-1-v1.0.0/Street-people-part-1.jar",
+            "sha256": "9e7fd014c2a2d7c3e9ccf1778271483aa37221777e85d72edb596c055b516934",
+            "size": 27024792,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/bloom-street-people-1/banner.jpg",
+                "logo": "art/bloom-street-people-1/desktop_logo.png",
+                "screenshots": [
+                    "art/bloom-street-people-1/1.jpg",
+                    "art/bloom-street-people-1/2.jpg",
+                    "art/bloom-street-people-1/3.jpg",
+                    "art/bloom-street-people-1/4.jpg"
+                ]
+            }
         }
     ]
 }
