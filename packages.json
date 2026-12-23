@@ -300,7 +300,7 @@
                      {
                          "id":  "window-95",
                          "name":  "Windows 95",
-                         "description":  "A Java application that uses the JPC emulator to boot and run a real Windows 95 installation, launching it as a virtual PC. Windows 95 is not included: you need to provide your own Windows 95 disk image and place it in the app's resources folder as win95.img.",
+                         "description":  "A Java application that uses the JPC emulator to boot and run a real Windows 95 installation, launching it as a virtual PC. Windows 95 is not included: you need to provide your own Windows 95 disk image. In the Triton Store, install the app and drop the image on this page. You can also place it in the app's resources folder yourself, as win95.img.",
                          "version":  "1.0.4",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
@@ -317,7 +317,8 @@
                                               "id":  "triton-jpc",
                                               "min":  "1.0.0"
                                           }
-                                      ]
+                                      ],
+                         "userFile":  {"heading": "Your disk image", "what": "Windows 95 disk image", "hint": "A hard disk image (.img) with Windows 95 installed on it. A Windows CD image (.iso) won't start.", "saveAs": "resources/win95.img", "alsoAt": ["resources/images/win95.img"], "check": "hard-disk"}
                      },
                      {
                          "id":  "games",
@@ -474,13 +475,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.16",
+                         "version":  "1.0.17",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.16/Triton-Store.zip",
-                         "sha256":  "f86e1e6599ffebf15af508ae62591a45ce38358d71b6429c8ee97915152f6481",
-                         "size":  238909,
+                         "url":  "triton-store-v1.0.17/Triton-Store.zip",
+                         "sha256":  "d0331875d9ba40342ac9445d0441ce6e96751b24f9cd89c63310076ebc98a6c8",
+                         "size":  246265,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -1328,10 +1329,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.16.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.17.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
