@@ -1047,6 +1047,30 @@
                     "art/two-suns-patch/2.png"
                 ]
             }
+        },
+        {
+            "id": "extradel",
+            "name": "Delete Guard and Additional Key Interception Add-on",
+            "displayTitle": "ExtraDel",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "System Mod",
+            "tagline": "Asks before you delete desktop files, and adds Del and Shift+Del",
+            "description": "Asks before a file on your Triton desktop is deleted, and lets you delete with the keyboard.\n\n## What it adds\n\n* **Del:** asks first, then moves the selected files to the Trash. For an app or a shortcut, it opens Triton's own Remove window.\n* **Shift+Del:** warns you, then deletes the selected files for good. They don't go to the Trash and can't be restored. Apps and shortcuts can't be deleted this way.\n* **Right-click > Delete:** asks first, then moves the file to the Trash. This one needs Triton Prototype 156 Build 4 or newer.\n\nThe keys only work while the desktop is in front, so Del still does its usual job inside your apps. Both keys are listed under Desktop on the Keybinds page.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* On Builds 1 to 3 both keys work and ask first, but right-click > Delete still moves files to the Trash without asking.\n\n## How to use it\n\nInstall it and restart Triton. Vortex lists it as Delete Guard.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex, then restart Triton.",
+            "updated": "2026-12-23",
+            "path": "vortex-module/system/Delete Guard.jar",
+            "url": "extradel-v1.0.0/Delete-Guard.jar",
+            "sha256": "b9ab7887737c757204fcffe5d052bfc8e8b30966ae7ff658b78af2fdbcd9e15c",
+            "size": 12131,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/extradel/banner.jpg",
+                "logo": "art/extradel/desktop_logo.png",
+                "screenshots": [
+                    "art/extradel/1.png",
+                    "art/extradel/2.png"
+                ]
+            }
         }
     ],
     "skills": [
