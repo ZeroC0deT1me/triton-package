@@ -4,7 +4,8 @@
                  {
                      "layout":  "hero",
                      "items":  [
-                                   "meridian"
+                                   "meridian",
+                                   "extradel"
                                ]
                  },
                  {
@@ -1064,7 +1065,7 @@
             "size": 12131,
             "triton.min": "p156-b1",
             "art": {
-                "banner": "art/extradel/banner.jpg",
+                "banner": "art/extradel/banner-v2.jpg",
                 "logo": "art/extradel/desktop_logo.png",
                 "screenshots": [
                     "art/extradel/1.png",
