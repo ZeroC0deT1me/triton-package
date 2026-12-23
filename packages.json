@@ -1297,6 +1297,40 @@
                     "art/triton-store-win95/3.png"
                 ]
             }
+        },
+        {
+          "id": "meridian-win95-pages",
+          "name": "Win95 Pages for Meridian",
+          "version": "1.0.0",
+          "author": "ZeroC0deT1me",
+          "category": "Skin",
+          "tagline": "Gives Meridian's home page and websites the Win95 look",
+          "description": "A mod for Meridian, Triton's browser. While Triton wears the Win95 skin, Meridian's home page and the websites you visit do too: gray panels, square beveled buttons, classic scroll bars and plain lettering.\n\nWith any other skin, pages look the same as before.\n\n## How to use it\n\n* Install this mod.\n* Close Meridian, wait about ten seconds and open it again. Triton compiles the mod as Meridian opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Choose how much each site changes\n\nRight-click a page and choose Win95 look. You can use shapes and colors, only the shapes, or turn it off, for one site or for every site.\n\n## Do I need it?\n\n* **Meridian 1.1.7 or newer:** yes. The Win95 page look stays off until you install this mod.\n* **Meridian 1.1.6:** no. The look is already on.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Meridian:** 1.1.7 or newer.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen Meridian.\n\nNot affiliated with or endorsed by Microsoft.",
+          "updated": "2026-12-22",
+          "app": "meridian",
+          "appVersions": [
+            "1.1.7",
+            "1.1.8",
+            "1.1.9",
+            "1.2.*"
+          ],
+          "url": "meridian-win95-pages-v1.0.0/meridian-win95-pages.zip",
+          "sha256": "cfb9f4b62a270635a43603d9012d58e0d794eeaabfcc51ffd5dca35066d411c8",
+          "size": 504,
+          "triton.min": "p156-b1",
+          "requires": [
+            {
+              "id": "unlock-win95-skin"
+            }
+          ],
+          "art": {
+            "banner": "art/meridian-win95-pages/banner.jpg",
+            "logo": "art/meridian-win95-pages/desktop_logo.png",
+            "screenshots": [
+              "art/meridian-win95-pages/1.png",
+              "art/meridian-win95-pages/2.png"
+            ]
+          }
         }
     ],
     "widgets": [
