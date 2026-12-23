@@ -1023,6 +1023,30 @@
                     "art/no-setting-transition/2.png"
                 ]
             }
+        },
+        {
+            "id": "two-suns-patch",
+            "name": "Patch - Two Suns",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Background Addon",
+            "tagline": "Fixes two suns showing after startup on the Firewatch wallpaper",
+            "description": "With the Firewatch wallpaper across several screens, two suns could show for up to a minute after Triton starts. This patch makes every screen agree on one sun as soon as the wallpaper is ready.\n\nIt changes no files and no settings.\n\n## Do I need it?\n\n* **Triton Prototype 156 Build 1, 2 or 3:** yes, if you use the Firewatch wallpaper on two or more screens.\n* **Build 4 or newer:** no. The fix is built in.\n* **One screen:** no. The problem only happens across screens.\n\n## How to use it\n\nInstall it and restart Triton. There is nothing to set up.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex, then restart Triton.\n\n## Credits\n\nWallpaper art in the pictures by u/Giddo2 (https://www.reddit.com/user/Giddo2/). Not affiliated with the Firewatch game.",
+            "updated": "2026-12-23",
+            "path": "vortex-module/system/Patch - Two Suns.jar",
+            "url": "two-suns-patch-v1.0.0/Patch-Two-Suns.jar",
+            "sha256": "1ff734eb3f26688a41d639b79b4c58b9c205830c228ca6de3481598c61d1b7b8",
+            "size": 3417,
+            "triton.min": "p156-b1",
+            "triton.builtIn": "p156-b4",
+            "art": {
+                "banner": "art/two-suns-patch/banner.jpg",
+                "logo": "art/two-suns-patch/desktop_logo.png",
+                "screenshots": [
+                    "art/two-suns-patch/1.png",
+                    "art/two-suns-patch/2.png"
+                ]
+            }
         }
     ],
     "skills": [
