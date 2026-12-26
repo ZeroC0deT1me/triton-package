@@ -200,17 +200,27 @@
                          "name":  "JPC",
                          "tagline":  "The fast x86 PC emulator in 100% pure Java",
                          "description":  "JPC is a fast modern x86 PC emulator in pure Java. This build boots Windows 95 and Windows 98 SE (normal mode, not just Safe Mode), runs about 35% faster than the 2015 release, and has a full featured graphical debugger with time travel mode along with standard features like break and watch points. FreeDOS, DOS games and Linux images are included. No Windows disk images are included: to run Windows you need to provide your own disk image. The GPLv2 source of the included JPC build is in the app's source folder.",
-                         "version":  "1.1.4",
+                         "version":  "1.1.5",
                          "author":  "ianopolous",
                          "category":  "Application",
                          "path":  "desktop/container/applications/JPC",
-                         "url":  "triton-jpc-v1.1.4/JPC.zip",
-                         "sha256":  "574630a7c9ddb10e9c1f31f7c767e97abf8526e4182a8e1e0b2e8030922c79e1",
-                         "size":  50438882,
+                         "url":  "triton-jpc-v1.1.5/JPC.zip",
+                         "sha256":  "3b961457765192fe517a69e658607be6a3f30235c179c4140781ffd29c29c764",
+                         "size":  50446674,
                          "art":  {
                                      "banner":  "art/triton-jpc/banner.png",
                                      "logo":  "art/triton-jpc/desktop_logo.png"
-                                 }
+                                 },
+                         "userFile":  {
+                                          "heading":  "Your Windows 95 disk",
+                                          "what":  "Windows 95 disk image",
+                                          "hint":  "Only needed to boot Windows 95. A hard disk image (.img) with Windows 95 installed on it. A Windows CD image (.iso) won't start.",
+                                          "saveAs":  "resources/win95.img",
+                                          "alsoAt":  [
+                                              "resources/images/win95.img"
+                                          ],
+                                          "check":  "hard-disk"
+                         }
                      },
                      {
                          "id":  "soundboard",
@@ -302,13 +312,13 @@
                          "id":  "window-95",
                          "name":  "Windows 95",
                          "description":  "A Java application that uses the JPC emulator to boot and run a real Windows 95 installation, launching it as a virtual PC. Windows 95 is not included: you need to provide your own Windows 95 disk image. In the Triton Store, install the app and drop the image on this page. You can also place it in the app's resources folder yourself, as win95.img.",
-                         "version":  "1.0.4",
+                         "version":  "1.0.5",
                          "author":  "ZeroC0deT1me",
                          "category":  "Application",
                          "path":  "desktop/container/applications/Windows 95",
-                         "url":  "window-95-v1.0.4/Windows-95.zip",
-                         "sha256":  "e33da7f4d9c020a089de7d621045ec6bf02bd67c1417a15a40fe4f03d268ff18",
-                         "size":  50424981,
+                         "url":  "window-95-v1.0.5/Windows-95.zip",
+                         "sha256":  "f875c087574b2c735968a13a0b589550c788113b589350bd01849544692f420c",
+                         "size":  50432733,
                          "art":  {
                                      "banner":  "art/window-95/banner.png",
                                      "logo":  "art/window-95/desktop_logo.png"
