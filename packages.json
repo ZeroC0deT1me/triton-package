@@ -1077,6 +1077,33 @@
                     "art/extradel/2.png"
                 ]
             }
+        },
+        {
+            "id": "unlock-mica-effect",
+            "name": "Win95 - Unlock Mica Effect",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Display Mod",
+            "tagline": "Use the Mica Effect with the Win95 skin",
+            "description": "Unlocks the Mica Effect while you use the Win95 skin. Windows show a soft, blurred picture of the desktop behind them, while title bars, buttons and lists keep the Win95 look.\n\nWithout this plugin, Mica Effect is off and grayed out in Settings.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n* Go to Settings > Appearance > Extra Feature and tick Mica Effect.\n\nIt also unlocks Mica for the Modern skin. Mica has no effect with Liquid Glass. The Mica Effect is still experimental.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 4 or newer.\n* **Unlock Win95 Skin:** the store installs it with this plugin if you don't have it yet.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex. Windows go back to their plain background. Your choice is kept, so Mica returns if you install it again.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-26",
+            "path": "vortex-module/system/Win95 - Unlock Mica Effect.jar",
+            "url": "unlock-mica-effect-v1.0.0/Win95-Unlock-Mica-Effect.jar",
+            "sha256": "6f38511a925cbbe86a42681840789b53be80c15c08bf563c7f7da57c9d5b1e96",
+            "size": 1704,
+            "triton.min": "p156-b4",
+            "requires": [
+                {
+                    "id": "unlock-win95-skin"
+                }
+            ],
+            "art": {
+                "banner": "art/unlock-mica-effect/banner.jpg",
+                "logo": "art/unlock-mica-effect/desktop_logo.png",
+                "screenshots": [
+                    "art/unlock-mica-effect/1.jpg"
+                ]
+            }
         }
     ],
     "skills": [
@@ -1431,6 +1458,7 @@
                     "subtitle": "More places that follow the Win95 skin",
                     "items": [
                         "unlock-win95-dynamic-wallpaper",
+                        "unlock-mica-effect",
                         "triton-store-win95",
                         "meridian-win95-pages"
                     ]
