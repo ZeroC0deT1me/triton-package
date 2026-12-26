@@ -8,7 +8,7 @@
                                    "win95-pack",
                                    "firewatch-wallpaper-pack",
                                    "games",
-                                   "soundboard",
+                                   "cyber-box",
                                    "mode-manager"
                                ]
                  },
@@ -475,13 +475,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.18",
+                         "version":  "1.0.19",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.18/Triton-Store.zip",
-                         "sha256":  "9f7f3a4a98cd8551469f1958930a660fe172c329b807acaf962e89a65fc2bc31",
-                         "size":  246718,
+                         "url":  "triton-store-v1.0.19/Triton-Store.zip",
+                         "sha256":  "77cb94896b890c80e379aa2ae2c5bd7c66200454390f822a0e9ce34cd7035f81",
+                         "size":  246916,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -810,7 +810,10 @@
                                      "gods-eye-view",
                                      "ghidra",
                                      "jd-gui"
-                                 ]
+                                 ],
+                        "art": {
+                            "banner": "art/cyber-box/banner.jpg"
+                        }
                     }
                 ],
     "plugins":  [
@@ -1081,16 +1084,16 @@
         {
             "id": "unlock-mica-effect",
             "name": "Win95 - Unlock Mica Effect",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "author": "ZeroC0deT1me",
             "category": "Display Mod",
             "tagline": "Use the Mica Effect with the Win95 skin",
-            "description": "Unlocks the Mica Effect while you use the Win95 skin. Windows show a soft, blurred picture of the desktop behind them, while title bars, buttons and lists keep the Win95 look.\n\nWithout this plugin, Mica Effect is off and grayed out in Settings.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n* Go to Settings > Appearance > Extra Feature and tick Mica Effect.\n\nIt also unlocks Mica for the Modern skin. Mica has no effect with Liquid Glass. The Mica Effect is still experimental.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 4 or newer.\n* **Unlock Win95 Skin:** the store installs it with this plugin if you don't have it yet.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex. Windows go back to their plain background. Your choice is kept, so Mica returns if you install it again.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "Unlocks the Mica Effect for the Win95 skin. Windows show a soft, blurred picture of the desktop behind them, while title bars, buttons and lists keep the Win95 look.\n\nWithout this plugin, Mica Effect is off and grayed out while you use Win95. The Modern skin has Mica without it.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n* Go to Settings > Appearance > Extra Feature and tick Mica Effect.\n\nThe Mica Effect is still experimental.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 4 or newer.\n* **Unlock Win95 Skin:** the store installs it with this plugin if you don't have it yet.\n\n## Removing it\n\nUninstall it here, or switch it off in Vortex. Win95 windows go back to plain gray. Your choice is kept, so Mica returns if you install it again.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-26",
             "path": "vortex-module/system/Win95 - Unlock Mica Effect.jar",
-            "url": "unlock-mica-effect-v1.0.0/Win95-Unlock-Mica-Effect.jar",
-            "sha256": "6f38511a925cbbe86a42681840789b53be80c15c08bf563c7f7da57c9d5b1e96",
-            "size": 1704,
+            "url": "unlock-mica-effect-v1.0.1/Win95-Unlock-Mica-Effect.jar",
+            "sha256": "cf966c47f30c2482d564cca89ca67a6bfaef582bd3f8553a16c2357e5ff4a6be",
+            "size": 1713,
             "triton.min": "p156-b4",
             "requires": [
                 {
@@ -1356,10 +1359,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.18.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.19.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
