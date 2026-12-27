@@ -1122,6 +1122,34 @@
                     "art/unlock-mica-effect/1.jpg"
                 ]
             }
+        },
+        {
+            "id": "proteus-win95",
+            "name": "Proteus Win95",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Skin Mod",
+            "tagline": "Win95 look for the Proteus app",
+            "description": "Gives Proteus the Win95 look. While Triton wears the Win95 skin, Proteus does too: gray pages, square beveled buttons, white boxes and black text in the skin's own lettering.\n\nWith any other skin, Proteus looks the same as before.\n\n## How to use it\n\n* Install this plugin and restart Triton.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n* Open Proteus.\n\n## What stays dark\n\n* The 3D views (Neural Map and Triton Reflexive Kernel) and the Cortex call graph keep their dark screens.\n* Windows you open with Pop Out keep Proteus's own look.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Proteus:** get it from the store if you don't have it yet.\n* **Unlock Win95 Skin:** the store installs it with this plugin if you don't have it yet.\n\n## Removing it\n\nUninstall it here and restart Triton, or switch it off in Vortex. Proteus goes back to its own look.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-27",
+            "path": "vortex-module/system/Proteus Win95.jar",
+            "url": "proteus-win95-v1.0.0/Proteus-Win95.jar",
+            "sha256": "a33e4e5a87eba139cea5c093887f6a2715437618a2aafa079baaff4bb21d226b",
+            "size": 20623,
+            "triton.min": "p156-b1",
+            "requires": [
+                {
+                    "id": "unlock-win95-skin"
+                }
+            ],
+            "art": {
+                "banner": "art/proteus-win95/banner.jpg",
+                "logo": "art/proteus-win95/desktop_logo.png",
+                "screenshots": [
+                    "art/proteus-win95/1.png",
+                    "art/proteus-win95/2.png"
+                ]
+            }
         }
     ],
     "skills": [
@@ -1478,7 +1506,8 @@
                         "unlock-win95-dynamic-wallpaper",
                         "unlock-mica-effect",
                         "triton-store-win95",
-                        "meridian-win95-pages"
+                        "meridian-win95-pages",
+                        "proteus-win95"
                     ]
                 },
                 {
