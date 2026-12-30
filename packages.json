@@ -1150,6 +1150,28 @@
                     "art/proteus-win95/2.png"
                 ]
             }
+        },
+        {
+            "id": "shut-for-good",
+            "name": "ShutForGood",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "System Mod",
+            "tagline": "Shut down closes Triton instead of starting it again",
+            "description": "Makes Shut down really close Triton. Without this plugin, Triton starts again after a shutdown and waits at the boot selector.\n\n## What it does\n\n* **Shut down** closes Triton and it stays closed. This works from the launcher, the Win95 start menu, the shutdown command in the terminal and Troy Remote.\n* **Restart** still restarts Triton as before.\n* Triton still saves your layout and closes things properly first.\n\nIt closes Triton, not your computer.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## How to use it\n\nInstall it and restart Triton. There is nothing to set up. To open Triton again after a shutdown, start it the way you normally do.\n\n## Removing it\n\nSwitch it off in Vortex, or uninstall it here and restart Triton. The boot selector comes back after a shutdown.\n\nIf you start Triton from an IDE, a shutdown ends with exit code 86 and a line about a missing restart file. That is normal with this plugin.",
+            "updated": "2026-12-30",
+            "path": "vortex-module/system/ShutForGood.jar",
+            "url": "shut-for-good-v1.0.0/ShutForGood.jar",
+            "sha256": "f765ade67c89479423986fa635b86b8bdb64f45cb3315a0d5dbd5c9468bdbd69",
+            "size": 4262,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/shut-for-good/banner.jpg",
+                "logo": "art/shut-for-good/desktop_logo.png",
+                "screenshots": [
+                    "art/shut-for-good/1.png"
+                ]
+            }
         }
     ],
     "skills": [
