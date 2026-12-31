@@ -1332,25 +1332,27 @@
             }
         },
         {
-            "id": "fix-many-folds",
-            "name": "FixManyFolds",
+            "id": "fix-big-folds",
+            "name": "FixBigFolds",
             "version": "1.0.0",
             "author": "ZeroC0deT1me and Sharkma Dev",
             "category": "Patch Mod",
             "tagline": "Stops Triton freezing when a folder holds a huge number of files",
-            "description": "Stops Folder Explorer from freezing all of Triton when you open a folder that holds a huge number of files.\n\n## The problem\n\nFolder Explorer loads everything in a folder at once. With a huge number of files, the whole desktop stops responding until it is done.\n\n## Who it's for\n\n* **Triton:** Prototype 156 Build 1 to Build 5.\n* Anyone who opens folders with thousands of files.\n\n## When can I get it?\n\nIt is still being made. When it is ready, you can install it from this page.",
+            "description": "Stops Folder Explorer from freezing all of Triton when you open a folder that holds a huge number of files.\n\n## What it does\n\n* **Opens big folders right away.** Only the files you can see are loaded, and the rest follow as you scroll.\n* **Loads icons in the background**, so Triton keeps responding.\n* **Covers the Details view and the file picker too.** The picker can still pause for a moment on very big folders.\n\nIn our test on Build 5, opening 2,000 files froze Triton for about 13 seconds. With this patch, 6,000 files opened in under a tenth of a second.\n\n## Good to know\n\n* **Restart Triton** after installing or removing it.\n* **For Triton Prototype 156 Build 1 to Build 5.**\n* When you drag a selection box while scrolling, only the files near the visible part are selected.\n* Triton's plugin list shows it as \"Patch - Big Folders\".\n* It works in memory only. Triton's own files are not changed, and folders with fewer than 200 items open as before.",
             "updated": "2026-12-31",
             "released": "2026-12-31",
-            "comingSoon": true,
-            "platforms": [
-                "coming soon"
-            ],
-            "path": "vortex-module/system/FixManyFolds.jar",
+            "path": "vortex-module/system/Patch - Big Folders.jar",
+            "url": "fix-big-folds-v1.0.0/Patch-Big-Folders.jar",
+            "sha256": "493759db807e7c3ec4551c88eeff7dcda1edde20ae085dba3b4e88d4b4a23def",
+            "size": 37754,
             "triton.min": "p156-b1",
             "triton.max": "p156-b5",
             "art": {
-                "banner": "art/fix-many-folds/banner.jpg",
-                "logo": "art/fix-many-folds/desktop_logo.png"
+                "banner": "art/fix-big-folds/banner.jpg",
+                "logo": "art/fix-big-folds/desktop_logo.png",
+                "screenshots": [
+                    "art/fix-big-folds/1.png"
+                ]
             }
         }
     ],
