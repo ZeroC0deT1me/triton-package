@@ -1172,6 +1172,29 @@
                     "art/shut-for-good/1.png"
                 ]
             }
+        },
+        {
+            "id": "hide-all-windows",
+            "name": "Hide All Windows",
+            "version": "1.1.1",
+            "author": "ZeroC0deT1me",
+            "category": "System Mod",
+            "tagline": "One button in the quick tray to show your desktop",
+            "description": "Adds a **Hide all windows** button to the quick tray, the panel that opens from the tray in the bottom bar.\n\n## What it does\n\n* **Press it:** every open window is minimized, so you can see your Triton desktop. That includes Triton's apps and, on Windows, your other programs too. The tray closes itself.\n* **Press it again:** with nothing open, the windows it hid come back.\n* Docks, widgets and other pieces of the desktop stay where they are.\n\n**Win+D** in Triton hides Triton's apps only. This button also hides your other programs.\n\n## Good to know\n\n* Programs running as administrator stay open, unless Triton is running as administrator too.\n* On Linux and macOS, only Triton's own apps are hidden.\n* With the Win95 skin, the button is called **Hide windows**.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n\n## How to use it\n\nInstall it and restart Triton. Open the quick tray and look for the button after Keyboard.\n\n## Removing it\n\nSwitch it off in Settings under Extensions, or uninstall it here and restart Triton.",
+            "updated": "2026-12-31",
+            "path": "vortex-module/system/Hide All Windows.jar",
+            "url": "hide-all-windows-v1.1.1/Hide-All-Windows.jar",
+            "sha256": "0ce124f173753827d7d61e750639027d22c0e0ee242b42b67021fcc8def9ea6b",
+            "size": 12101,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/hide-all-windows/banner.jpg",
+                "logo": "art/hide-all-windows/desktop_logo.png",
+                "screenshots": [
+                    "art/hide-all-windows/1.png",
+                    "art/hide-all-windows/2.png"
+                ]
+            }
         }
     ],
     "skills": [
