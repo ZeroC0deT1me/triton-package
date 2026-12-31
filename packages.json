@@ -1504,6 +1504,53 @@
                     "art/digital-clock/1.jpg"
                 ]
             }
+        },
+        {
+            "id": "cassette-player",
+            "name": "Cassette Player",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Music",
+            "tagline": "A tape deck that plays your music on the desktop",
+            "description": "A tape deck for your desktop. The cassette in the deck is the song that is playing: its reels turn, and the tape winds across as the song goes on.\n\n## Playing music\n\n* **Tapes:** click the cassette or the tape button to choose another tape from your Music folder.\n* **Controls:** play, pause, next, previous and volume. They work with Triton's Media Player.\n* **Two sides:** songs that belong together share one cassette, with an A and a B side.\n* **Equalizer:** shows the sound as it plays. You can turn it off.\n\nTriton's own songs have their own cassette designs. Your other songs get a cassette in a color of their own.\n\n## Make it fit\n\nResize it to be wide, small or tall. With the Win95 skin, it turns into a Windows 95 style player.\n\nRight-click it to choose a tape, turn the equalizer on or off, check your Music folder again, or open Media Player.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer. New Triton installs already include this widget.\n\nNot affiliated with or endorsed by Microsoft.",
+            "updated": "2026-12-31",
+            "path": "desktop/modular-addon/cassette-player.jar",
+            "url": "cassette-player-v1.0.0/cassette-player.jar",
+            "sha256": "5e9514df5d1c9e4ff8ae1d673d66b67d645a3a3cadf2bc5a3b391a9fedb63a36",
+            "size": 8934688,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/cassette-player/banner.jpg",
+                "logo": "art/cassette-player/desktop_logo.png",
+                "screenshots": [
+                    "art/cassette-player/1.jpg",
+                    "art/cassette-player/2.jpg",
+                    "art/cassette-player/3.jpg"
+                ]
+            }
+        },
+        {
+            "id": "eq-visualizer",
+            "name": "EQ Visualizer",
+            "version": "1.6.2",
+            "author": "ZeroC0deT1me",
+            "category": "Music",
+            "tagline": "See the sound playing on your computer as moving bars",
+            "description": "Moving bars that show the sound playing on your computer, right on your desktop.\n\n## Make it yours\n\nRight-click the widget to change it:\n\n* **Sound:** everything you hear (Master), or one Triton sound channel.\n* **Bars:** white, spectrum colors, your Triton color, or the color of the song in Media Player.\n* **Background:** a dark panel or transparent.\n* **Line:** song progress, a plain line, or none.\n* **Upside Down:** the bars hang down, for the top of your screen.\n* **What's playing:** show or hide the name of the song.\n* **Move EQ Behind Icons:** draws the bars on the wallpaper, under your icons.\n\n## Tip\n\nWith the bars behind your icons, hold Shift to move the widget, or Shift and right-click for its menu.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer. New Triton installs already include this widget.",
+            "updated": "2026-12-31",
+            "path": "desktop/modular-addon/eq-visualizer.jar",
+            "url": "eq-visualizer-v1.6.2/eq-visualizer.jar",
+            "sha256": "8c8bc9aabb113a729800a6db904d5da0aba3ea221571943a13ee40b9186ec04b",
+            "size": 52555,
+            "triton.min": "p156-b1",
+            "art": {
+                "banner": "art/eq-visualizer/banner.jpg",
+                "logo": "art/eq-visualizer/desktop_logo.png",
+                "screenshots": [
+                    "art/eq-visualizer/1.jpg",
+                    "art/eq-visualizer/2.jpg"
+                ]
+            }
         }
     ],
     "packs": [
