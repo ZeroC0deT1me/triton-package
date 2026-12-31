@@ -1,5 +1,16 @@
 {
     "schema":  2,
+    "favorites": [
+        {
+            "page": "plugins",
+            "title": "Current Dev. Favorite",
+            "items": [
+                "hide-all-windows",
+                "unlock-win95-skin",
+                "extradel"
+            ]
+        }
+    ],
     "pages": [{"id": "widgets-page", "page": "widgets", "name": "Widgets", "tagline": "Clocks, players and more, right on your desktop", "art": {"banner": "art/widgets-page/banner.jpg"}}],
     "posters": ["bloom-street-people-1", "gods-eye-view", "triton-jpc", "digital-clock"],
     "home":  [
@@ -487,13 +498,13 @@
                          "id":  "triton-store",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.24",
+                         "version":  "1.0.25",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.24/Triton-Store.zip",
-                         "sha256":  "4b26071e2fe413dfe3d03c959d93e32f29f0282abe9e5e190a941123fbb2def8",
-                         "size":  253420,
+                         "url":  "triton-store-v1.0.25/Triton-Store.zip",
+                         "sha256":  "d8d85cbceabdd5b3aa8f887efab40e8e23e964aff7f94f7a723de1a2491f3771",
+                         "size":  259292,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -1196,6 +1207,31 @@
                     "art/hide-all-windows/2.png"
                 ]
             }
+        },
+        {
+            "id": "folder-label-position-legacy",
+            "name": "Folder Label Position (Legacy)",
+            "version": "1.0.0",
+            "author": "Sharkma Dev · using Claude",
+            "authorLabel": "Creator",
+            "category": "Display Mod",
+            "tagline": "Show file and folder names above or under their icons",
+            "description": "Choose where folder windows show the name of each file and folder: **above the icon** or **under the icon**, like on the desktop.\n\n## What it does\n\n* Moves the names in folder windows and in the file picker. Windows that are already open change right away.\n* Starts with names **under** the icon. Your choice is remembered.\n* The desktop and the dock stay the same.\n\n## How to use it\n\nInstall it and restart Triton. Then open Settings > Extensions, find **Folder Label Position (Legacy)** and press **Configure** to pick a side.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 to Build 5. It is not offered on newer versions.\n\n## Removing it\n\nSwitch it off in Settings > Extensions, or uninstall it here and restart Triton. The names go back above the icons.",
+            "updated": "2026-12-31",
+            "path": "vortex-module/system/Folder Label Position Legacy.jar",
+            "url": "folder-label-position-legacy-v1.0.0/Folder-Label-Position-Legacy.jar",
+            "sha256": "e42d275ad21d057dcc3c645be00530d7c435f3a265df582e915d7c5d42cfb3bf",
+            "size": 11470,
+            "triton.min": "p156-b1",
+            "triton.max": "p156-b5",
+            "art": {
+                "banner": "art/folder-label-position-legacy/banner.jpg",
+                "logo": "art/folder-label-position-legacy/desktop_logo.png",
+                "screenshots": [
+                    "art/folder-label-position-legacy/1.png",
+                    "art/folder-label-position-legacy/2.png"
+                ]
+            }
         }
     ],
     "skills": [
@@ -1448,10 +1484,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.24.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.25.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24", "1.0.25"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
