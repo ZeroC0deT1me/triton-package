@@ -54,6 +54,8 @@
     "packages":  [
                      {
                          "id":  "meridian",
+                         "updated":  "2026-12-23",
+                         "released":  "2026-10-16",
                          "name":  "Meridian",
                          "tagline":  "Triton\u0027s browser and web runtime, built on Chromium.",
                          "description":  "Meridian is Triton\u0027s Chromium-based browser and web runtime. Built on **JCEF** (Java Chromium Embedded Framework), it renders the modern web inside Echelon without depending on an outside browser.\n\nMeridian doesn\u0027t only show pages. Web interfaces and Progressive Web Apps run as first-class Echelon apps: a PWA or self-hosted web UI opens in its own Meridian window, sits on the desktop as a tile, and behaves like any other Triton program.\n\n## Selenium integration\n* **Scripting:** inject and run scripts against loaded pages to customize, extend, or connect web content to Triton.\n* **Automation:** drive pages programmatically for navigation, form filling, data extraction, and repeatable workflows.\n* **Web apps as Triton apps:** wrap web interfaces and PWAs so they launch, dock, and run inside Echelon.\n\nFormerly ChromeSD. Meridian is the bridge between Triton and the web.",
@@ -83,6 +85,8 @@
                      },
                      {
                          "id":  "libreoffice",
+                         "updated":  "2026-08-07",
+                         "released":  "2026-08-07",
                          "name":  "LibreOffice",
                          "description":  "LibreOffice is a free and open-source office suite, based on OpenOffice, with additional features, better compatibility with Microsoft Office",
                          "version":  "1.0.1",
@@ -98,6 +102,8 @@
                      },
                      {
                          "id":  "tts",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-08-07",
                          "name":  "TTS",
                          "description":  "Text to Speech Application via Troy Voice Interface",
                          "version":  "1.0.3",
@@ -113,6 +119,8 @@
                      },
                      {
                          "id":  "youtube",
+                         "updated":  "2026-11-29",
+                         "released":  "2026-08-07",
                          "name":  "Youtube",
                          "description":  "PWA version of YouTube via Triton Meridian",
                          "version":  "1.0.5",
@@ -134,6 +142,8 @@
                      },
                      {
                          "id":  "watchtower",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-08-07",
                          "name":  "WatchTower",
                          "description":  "Privacy and Security Management Interface for Triton",
                          "version":  "1.0.0",
@@ -149,6 +159,8 @@
                      },
                      {
                          "id":  "vortex",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-08-07",
                          "name":  "Vortex",
                          "description":  "Triton Modification Loader Interface",
                          "version":  "1.0.3",
@@ -177,6 +189,8 @@
                      },
                      {
                          "id":  "proteus",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-08-07",
                          "name":  "Proteus",
                          "description":  "Triton Framework Visualizer",
                          "version":  "1.0.2",
@@ -193,6 +207,8 @@
                      },
                      {
                          "id":  "synapse",
+                         "updated":  "2026-11-29",
+                         "released":  "2026-08-07",
                          "name":  "Synapse",
                          "description":  "Triton Node Graph Editor",
                          "version":  "1.0.1",
@@ -209,6 +225,8 @@
                      },
                      {
                          "id":  "triton-jpc",
+                         "updated":  "2026-12-26",
+                         "released":  "2026-10-13",
                          "name":  "JPC",
                          "tagline":  "The fast x86 PC emulator in 100% pure Java",
                          "description":  "JPC is a fast modern x86 PC emulator in pure Java. This build boots Windows 95 and Windows 98 SE (normal mode, not just Safe Mode), runs about 35% faster than the 2015 release, and has a full featured graphical debugger with time travel mode along with standard features like break and watch points. FreeDOS, DOS games and Linux images are included. No Windows disk images are included: to run Windows you need to provide your own disk image. The GPLv2 source of the included JPC build is in the app's source folder.",
@@ -236,6 +254,8 @@
                      },
                      {
                          "id":  "soundboard",
+                         "updated":  "2026-11-29",
+                         "released":  "2026-10-13",
                          "name":  "SoundBoard",
                          "description":  "",
                          "version":  "1.0.2",
@@ -252,6 +272,8 @@
                      },
                      {
                          "id":  "mode-manager",
+                         "updated":  "2026-11-29",
+                         "released":  "2026-10-16",
                          "name":  "Mode Manager",
                          "description":  "Triton Desktop\u0027s display-mode controller",
                          "version":  "1.0.1",
@@ -268,6 +290,8 @@
                      },
                      {
                          "id":  "terminal",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-10-18",
                          "name":  "Terminal",
                          "description":  "",
                          "version":  "1.0.3",
@@ -296,6 +320,8 @@
                      },
                      {
                          "id":  "gods-eye-view",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-10-18",
                          "name":  "God\u0027s Eye View",
                          "description":  "A spy-satellite simulator in your browser, Photorealistic 3D globe. Live aircraft, ships, satellites, earthquakes, traffic, and public cameras. Hands-free voice control powered by a realtime AI agent.",
                          "version":  "1.0.3",
@@ -322,6 +348,8 @@
                      },
                      {
                          "id":  "window-95",
+                         "updated":  "2026-12-26",
+                         "released":  "2026-10-18",
                          "name":  "Windows 95",
                          "description":  "A Java application that uses the JPC emulator to boot and run a real Windows 95 installation, launching it as a virtual PC. Windows 95 is not included: you need to provide your own Windows 95 disk image. In the Triton Store, install the app and drop the image on this page. You can also place it in the app's resources folder yourself, as win95.img.",
                          "version":  "1.0.5",
@@ -345,6 +373,8 @@
                      },
                      {
                          "id":  "games",
+                         "updated":  "2026-12-02",
+                         "released":  "2026-11-13",
                          "name":  "Games",
                          "description":  "Your game library in one place: browse, search and play",
                          "version":  "1.0.2",
@@ -379,6 +409,8 @@
                      },
                      {
                          "id":  "openidea",
+                         "updated":  "2026-11-29",
+                         "released":  "2026-11-13",
                          "name":  "OpenIDEA",
                          "description":  "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
                          "version":  "1.0.2",
@@ -394,6 +426,8 @@
                      },
                      {
                          "id":  "autopsy",
+                         "updated":  "2026-12-06",
+                         "released":  "2026-11-23",
                          "name":  "Autopsy",
                          "description":  "Autopsy, the open-source digital forensics platform, inside Triton. The first open downloads Autopsy (about 1.2 GB) into Triton\u0027s folder and unpacks it there without installing it on the PC, with its settings kept in your Triton user folder. Windows and Linux (x64); on Linux it may ask for your password once to install the disk-image libraries it needs.",
                          "version":  "1.0.3",
@@ -409,6 +443,8 @@
                      },
                      {
                          "id":  "geo-sleuth",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Geo Sleuth",
                          "description":  "Find where a photo was taken. Runs the open-source geo-sleuth method (clues, reverse image search, satellite and street-view matching, sun and shadow math) through a headless agent as a background job, and reports the coordinates, error radius and evidence when it\u0027s done. Troy can start a search too: ask him where a photo was taken.",
                          "version":  "1.0.1",
@@ -421,6 +457,8 @@
                      },
                      {
                          "id":  "ghidra",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Ghidra",
                          "description":  "Ghidra, the open-source reverse-engineering suite, inside Triton. The first open downloads Ghidra (about 570 MB) into Triton\u0027s folder and runs it on Triton\u0027s own Java, with its settings kept in your Triton user folder.",
                          "version":  "1.0.1",
@@ -436,6 +474,8 @@
                      },
                      {
                          "id":  "jd-gui",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "JD-GUI",
                          "description":  "JD-GUI, the Java decompiler, inside Triton. Opens JAR, class, WAR and EAR files and shows their bytecode as readable Java source. Runs on Triton\u0027s own Java, with its settings kept in your Triton user folder. Launch with Codex sends files here.",
                          "version":  "1.0.1",
@@ -451,6 +491,8 @@
                      },
                      {
                          "id":  "package-manager",
+                         "updated":  "2026-12-26",
+                         "released":  "2026-11-23",
                          "name":  "Package Manager",
                          "description":  "The Triton app store: browse the triton-package catalogue, then install, update and remove apps. Triton keeps it up to date on its own.",
                          "version":  "1.0.6",
@@ -466,6 +508,8 @@
                      },
                      {
                          "id":  "transfer",
+                         "updated":  "2026-12-21",
+                         "released":  "2026-11-23",
                          "name":  "Transfer",
                          "description":  "Move Triton between this computer and drives: PortSync with marked drives, review files staged from a drive, or duplicate the whole install onto one.",
                          "version":  "1.0.1",
@@ -481,6 +525,8 @@
                      },
                      {
                          "id":  "image-viewer",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Image Viewer",
                          "description":  "Opens pictures from anywhere in Triton, with zoom, pan, folder navigation and an immersive full-screen mode.",
                          "version":  "1.0.0",
@@ -496,21 +542,25 @@
                      },
                      {
                          "id":  "triton-store",
+                         "updated":  "2026-12-31",
+                         "released":  "2026-11-23",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.25",
+                         "version":  "1.0.26",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.25/Triton-Store.zip",
-                         "sha256":  "d8d85cbceabdd5b3aa8f887efab40e8e23e964aff7f94f7a723de1a2491f3771",
-                         "size":  259292,
+                         "url":  "triton-store-v1.0.26/Triton-Store.zip",
+                         "sha256":  "31618012a8b69f0c7066551378fef564b9196f994f46b284933dd0f970f48df5",
+                         "size":  261798,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
                      },
                      {
                          "id":  "task-manager",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Task Manager",
                          "description":  "Desktop tile for the Triton Task Manager: processes, performance, CPU and memory use, and ending tasks.",
                          "version":  "1.0.0",
@@ -526,6 +576,8 @@
                      },
                      {
                          "id":  "contacts",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Contacts",
                          "description":  "Everyone Triton knows, one card each: names, face and voice profiles and other details.",
                          "version":  "1.0.1",
@@ -541,6 +593,8 @@
                      },
                      {
                          "id":  "calendar",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Calendar",
                          "description":  "Appointments, meetings, calls and events, and who they are with, as a day timeline, a week by the hour or a month at a glance.",
                          "version":  "1.0.1",
@@ -556,6 +610,8 @@
                      },
                      {
                          "id":  "phone",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Phone",
                          "description":  "Triton as a telephone: today\u0027s calls, call history, a keypad, your contacts and calls to make later.",
                          "version":  "1.0.1",
@@ -571,6 +627,8 @@
                      },
                      {
                          "id":  "forge",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Forge",
                          "description":  "An AI workspace: chat with an assistant and work with files and workflows.",
                          "version":  "1.0.0",
@@ -586,6 +644,8 @@
                      },
                      {
                          "id":  "troy",
+                         "updated":  "2026-12-21",
+                         "released":  "2026-11-23",
                          "name":  "Troy",
                          "description":  "Troy\u0027s chat page in Meridian. Pick Troy in the model menu and he answers like he does by voice, running his skills (volume, apps and the rest) and speaking the reply, or pick the local Qwen model for a free chat on this computer. The first open sets up Qwen inside Triton\u0027s folder; after that it opens right away.",
                          "version":  "1.0.2",
@@ -622,6 +682,8 @@
                      },
                      {
                          "id":  "calculator",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Calculator",
                          "description":  "Scientific calculator with typed expressions and degree or radian trigonometry.",
                          "version":  "1.0.1",
@@ -637,6 +699,8 @@
                      },
                      {
                          "id":  "book-reader",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Book Reader",
                          "description":  "Reads PDF, EPUB and TXT as a two-page spread and can read aloud sentence by sentence. Comes with two classic public-domain books.",
                          "version":  "1.0.1",
@@ -664,6 +728,8 @@
                      },
                      {
                          "id":  "media-player",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Media Player",
                          "description":  "Plays music and video from anywhere in Triton, with your Music library, a queue, shuffle, repeat and full screen.",
                          "version":  "1.0.0",
@@ -679,6 +745,8 @@
                      },
                      {
                          "id":  "folder-explorer",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-23",
                          "name":  "Folder Explorer",
                          "description":  "Browse the folders and files on this computer and open them in Triton apps.",
                          "version":  "1.0.1",
@@ -694,6 +762,8 @@
                      },
                      {
                          "id":  "recorder",
+                         "updated":  "2026-11-23",
+                         "released":  "2026-11-23",
                          "name":  "Recorder",
                          "description":  "Record a display or a window with microphone, system audio and camera, then polish it: auto-zooms on your clicks, a smooth animated cursor, a styled frame on a wallpaper, a camera bubble, and trims, cuts, speed changes and notes on a timeline. Exports MP4 or GIF.",
                          "version":  "1.0.0",
@@ -709,6 +779,8 @@
                      },
                      {
                          "id":  "gba",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-11-28",
                          "name":  "GBA",
                          "description":  "Game Boy Advance emulator with sound, battery saves (SRAM, Flash, EEPROM), the cartridge clock, save states, fast-forward and a debugger. Comes with 2048 Too, a free tile-merging puzzle; bring your own .gba or .zip ROMs for anything else. No BIOS file needed.",
                          "version":  "1.0.2",
@@ -728,6 +800,8 @@
                      },
                      {
                          "id":  "camera",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-12-08",
                          "name":  "Camera",
                          "description":  "Photos and videos from any connected camera, with sound, a self-timer, mirror, grid and a camera picker. It shares the camera with face sign-in and gestures, and lets go of it when hidden.",
                          "version":  "1.0.0",
@@ -744,6 +818,8 @@
                      },
                      {
                          "id":  "weather",
+                         "updated":  "2026-12-21",
+                         "released":  "2026-12-08",
                          "name":  "Weather",
                          "description":  "Local weather at a glance: the forecast, rain, wind, humidity and air quality (PM2.5). Opens on the last report straight away, then refreshes. Troy and Luca can open it on any place you ask about. Data from Open-Meteo.",
                          "version":  "1.0.1",
@@ -760,6 +836,8 @@
                      },
                      {
                          "id":  "module-restorer",
+                         "updated":  "2026-12-21",
+                         "released":  "2026-12-08",
                          "name":  "Module Restorer",
                          "description":  "Browse the storage bin and put archived apps back where they were.",
                          "version":  "1.0.1",
@@ -787,6 +865,8 @@
                      },
                      {
                          "id":  "script-engine",
+                         "updated":  "2026-12-08",
+                         "released":  "2026-12-08",
                          "name":  "Script Engine",
                          "description":  "Run Codex scripts and watch their output, without freezing the desktop.",
                          "version":  "1.0.0",
@@ -802,6 +882,8 @@
                      },
                      {
                          "id":  "tutorial",
+                         "updated":  "2026-12-21",
+                         "released":  "2026-12-21",
                          "name":  "Tutorial",
                          "description":  "A guided tour of Triton for new users. Luca walks you through the desktop, the Launcher Dock, customization and appearance one step at a time, and points out each button as he names it. A search tutorial (ask how to do something and be shown) is coming.",
                          "version":  "1.0.0",
@@ -842,6 +924,7 @@
     "plugins":  [
         {
             "id": "firewatch-wallpaper-pack",
+            "released": "2026-12-22",
             "name": "Firewatch wallpaper",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -867,6 +950,7 @@
         },
         {
             "id": "dusk-station-fix",
+            "released": "2026-12-22",
             "name": "(Legacy) Dusk Station Fix",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -893,6 +977,7 @@
         },
         {
             "id": "bloom-street-people-1",
+            "released": "2026-12-22",
             "name": "Bloom: Street People (Part 1)",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -922,6 +1007,7 @@
         },
         {
             "id": "unlock-win95-skin",
+            "released": "2026-12-22",
             "applies": "settings",
             "name": "Unlock Win95 Skin",
             "version": "1.0.0",
@@ -945,6 +1031,7 @@
         },
         {
             "id": "unlock-win95-dynamic-wallpaper",
+            "released": "2026-12-22",
             "applies": "settings",
             "name": "Unlock Win95 Dynamic Wallpaper",
             "version": "1.0.0",
@@ -973,6 +1060,7 @@
         },
         {
             "id": "lite-widget-unlock",
+            "released": "2026-12-22",
             "name": "WidgetUnlock",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -995,6 +1083,7 @@
         },
         {
             "id": "postcard-shadow",
+            "released": "2026-12-22",
             "name": "Postcard Shadow",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1018,6 +1107,7 @@
         },
         {
             "id": "skill-mcp-pack",
+            "released": "2026-12-22",
             "name": "Skill MCP Pack",
             "version": "1.1.0",
             "author": "ZeroC0deT1me",
@@ -1037,6 +1127,7 @@
         },
         {
             "id": "no-setting-transition",
+            "released": "2026-12-22",
             "name": "No Setting Transition Effect",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1060,6 +1151,7 @@
         },
         {
             "id": "two-suns-patch",
+            "released": "2026-12-23",
             "name": "Patch - Two Suns",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1084,6 +1176,7 @@
         },
         {
             "id": "extradel",
+            "released": "2026-12-23",
             "name": "Delete Guard and Additional Key Interception Add-on",
             "displayTitle": "ExtraDel",
             "version": "1.0.0",
@@ -1108,6 +1201,7 @@
         },
         {
             "id": "unlock-mica-effect",
+            "released": "2026-12-26",
             "applies": "settings",
             "name": "Win95 - Unlock Mica Effect",
             "version": "1.0.1",
@@ -1136,6 +1230,7 @@
         },
         {
             "id": "proteus-win95",
+            "released": "2026-12-27",
             "name": "Proteus Win95",
             "version": "1.0.1",
             "author": "ZeroC0deT1me",
@@ -1164,6 +1259,7 @@
         },
         {
             "id": "shut-for-good",
+            "released": "2026-12-30",
             "name": "ShutForGood",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1186,6 +1282,7 @@
         },
         {
             "id": "hide-all-windows",
+            "released": "2026-12-31",
             "name": "Hide All Windows",
             "version": "1.1.1",
             "author": "Sharkma Dev · using Claude",
@@ -1210,6 +1307,7 @@
         },
         {
             "id": "folder-label-position-legacy",
+            "released": "2026-12-31",
             "name": "Folder Label Position (Legacy)",
             "version": "1.0.0",
             "author": "Sharkma Dev",
@@ -1237,6 +1335,7 @@
     "skills": [
         {
             "id": "volume-skill",
+            "released": "2026-12-22",
             "name": "Volume by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1261,6 +1360,7 @@
         },
         {
             "id": "display-mode-skill",
+            "released": "2026-12-22",
             "name": "Display mode by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1285,6 +1385,7 @@
         },
         {
             "id": "wifi-skill",
+            "released": "2026-12-22",
             "name": "Wi-Fi by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1313,6 +1414,7 @@
         },
         {
             "id": "bluetooth-skill",
+            "released": "2026-12-22",
             "name": "Bluetooth by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1341,6 +1443,7 @@
         },
         {
             "id": "reply-language-skill",
+            "released": "2026-12-22",
             "name": "Reply language",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1365,6 +1468,7 @@
         },
         {
             "id": "app-window-skill",
+            "released": "2026-12-22",
             "name": "App windows by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1398,6 +1502,7 @@
         },
         {
             "id": "window-place-skill",
+            "released": "2026-12-22",
             "name": "Window layout by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1435,6 +1540,7 @@
         },
         {
             "id": "widget-skill",
+            "released": "2026-12-22",
             "name": "Widgets by voice",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1478,16 +1584,17 @@
     "mods": [
         {
             "id": "triton-store-win95",
+            "released": "2026-12-22",
             "name": "Win95 Skin for Triton Store",
             "displayTitle": "Store 95",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.25.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.26.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24", "1.0.25"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24", "1.0.25", "1.0.26"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
@@ -1509,6 +1616,7 @@
         },
         {
           "id": "meridian-win95-pages",
+          "released": "2026-12-22",
           "name": "Win95 Pages for Meridian",
           "version": "1.0.0",
           "author": "ZeroC0deT1me",
@@ -1545,6 +1653,7 @@
     "widgets": [
         {
             "id": "digital-clock",
+            "released": "2026-12-22",
             "name": "Digital Clock",
             "version": "1.5.3",
             "author": "ZeroC0deT1me",
@@ -1567,6 +1676,7 @@
         },
         {
             "id": "cassette-player",
+            "released": "2026-12-31",
             "name": "Cassette Player",
             "version": "1.0.0",
             "author": "ZeroC0deT1me",
@@ -1591,6 +1701,7 @@
         },
         {
             "id": "eq-visualizer",
+            "released": "2026-12-31",
             "name": "EQ Visualizer",
             "version": "1.6.2",
             "author": "ZeroC0deT1me",
