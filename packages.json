@@ -546,13 +546,13 @@
                          "released":  "2026-11-23",
                          "name":  "Triton Store",
                          "description":  "The Package Manager catalogue in an app-store look: Discover, Apps, Categories, Installed and Updates. Same catalogue and installs as Package Manager.",
-                         "version":  "1.0.27",
+                         "version":  "1.0.28",
                          "author":  "ZeroC0deT1me",
                          "category":  "System Application",
                          "path":  "desktop/container/applications/Triton Store",
-                         "url":  "triton-store-v1.0.27/Triton-Store.zip",
-                         "sha256":  "fa57b6b9456472522db25330252337c592bb0416e47405fcea130df38fed9e34",
-                         "size":  262233,
+                         "url":  "triton-store-v1.0.28/Triton-Store.zip",
+                         "sha256":  "eef9c83fd71966e3ab893de147b1b06093745f5cadbe28afc6878a6fbe305263",
+                         "size":  264962,
                          "art":  {
                                      "logo":  "art/triton-store/desktop_logo.png"
                                  }
@@ -1306,6 +1306,30 @@
             }
         },
         {
+            "id": "folder-label-position",
+            "name": "Folder Label Position",
+            "version": "1.0.0",
+            "author": "ZeroC0deT1me",
+            "category": "Display Mod",
+            "tagline": "Show file and folder names above or under their icons",
+            "description": "Choose where folder windows show the name of each file and folder: **above the icon** or **under the icon**, like on the desktop.\n\n## What it does\n\n* Moves the names in folder windows and in the file picker. Windows that are already open change right away.\n* Starts with names **under** the icon. Your choice is remembered.\n* The desktop stays the same.\n\n## How to use it\n\nInstall it and restart Triton. Then open Settings > Extensions, find **Folder Label Position** and press **Configure** to pick a side.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 6 or newer.\n* On Build 1 to Build 5, get **Folder Label Position (Legacy)** instead.\n\n## Removing it\n\nSwitch it off in Settings > Extensions, or uninstall it here and restart Triton. The names go back above the icons.",
+            "updated": "2026-12-31",
+            "released": "2026-12-31",
+            "path": "vortex-module/system/Folder Label Position.jar",
+            "url": "folder-label-position-v1.0.0/Folder-Label-Position.jar",
+            "sha256": "56293dfe2bf2425808a8c041c7cafd7c1661b06db19354dec0b563ffdec878d2",
+            "size": 7921,
+            "triton.min": "p156-b6",
+            "art": {
+                "banner": "art/folder-label-position/banner.jpg",
+                "logo": "art/folder-label-position/desktop_logo.png",
+                "screenshots": [
+                    "art/folder-label-position/1.png",
+                    "art/folder-label-position/2.png"
+                ]
+            }
+        },
+        {
             "id": "folder-label-position-legacy",
             "released": "2026-12-31",
             "name": "Folder Label Position (Legacy)",
@@ -1334,17 +1358,21 @@
         {
             "id": "fix-big-folds",
             "name": "FixBigFolds",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "author": "ZeroC0deT1me and Sharkma Dev",
+            "authors": [
+                "ZeroC0deT1me",
+                "Sharkma Dev"
+            ],
             "category": "Patch Mod",
             "tagline": "Stops Triton freezing when a folder holds a huge number of files",
-            "description": "Stops Folder Explorer from freezing all of Triton when you open a folder that holds a huge number of files.\n\n## What it does\n\n* **Opens big folders right away.** Only the files you can see are loaded, and the rest follow as you scroll.\n* **Loads icons in the background**, so Triton keeps responding.\n* **Covers the Details view and the file picker too.** The picker can still pause for a moment on very big folders.\n\nIn our test on Build 5, opening 2,000 files froze Triton for about 13 seconds. With this patch, 6,000 files opened in under a tenth of a second.\n\n## Good to know\n\n* **Restart Triton** after installing or removing it.\n* **For Triton Prototype 156 Build 1 to Build 5.**\n* When you drag a selection box while scrolling, only the files near the visible part are selected.\n* Triton's plugin list shows it as \"Patch - Big Folders\".\n* It works in memory only. Triton's own files are not changed, and folders with fewer than 200 items open as before.",
+            "description": "Stops Folder Explorer from freezing all of Triton when you open a folder that holds a huge number of files.\n\n## What it does\n\n* **Opens big folders right away.** Only the files you can see are loaded, and the rest follow as you scroll.\n* **Loads icons in the background**, so Triton keeps responding.\n* **Covers the Details view and the file picker too.** The picker can still pause for a moment on very big folders.\n\nIn our test on Build 5, opening 2,000 files froze Triton for about 13 seconds. With this patch, 6,000 files opened in under a tenth of a second.\n\n## Good to know\n\n* **Restart Triton** after installing or removing it.\n* **For Triton Prototype 156 Build 1 to Build 5.**\n* Triton's plugin list shows it as \"Patch - Big Folders\".\n* It works in memory only. Triton's own files are not changed, and folders with fewer than 200 items open as before.",
             "updated": "2026-12-31",
             "released": "2026-12-31",
             "path": "vortex-module/system/Patch - Big Folders.jar",
-            "url": "fix-big-folds-v1.0.0/Patch-Big-Folders.jar",
-            "sha256": "493759db807e7c3ec4551c88eeff7dcda1edde20ae085dba3b4e88d4b4a23def",
-            "size": 37754,
+            "url": "fix-big-folds-v1.0.1/Patch-Big-Folders.jar",
+            "sha256": "34c99fb89c8f91f4e682bce9babbe8c494210a21c301268f001af350a845b9f9",
+            "size": 38509,
             "triton.min": "p156-b1",
             "triton.max": "p156-b5",
             "art": {
@@ -1615,10 +1643,10 @@
             "author": "ZeroC0deT1me",
             "category": "Skin",
             "tagline": "Makes the Triton Store follow the Win95 skin",
-            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.27.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
+            "description": "A mod for the Triton Store. While Triton wears the Win95 skin, the store does too: square beveled buttons, white boxes, the pixel font and classic scroll bars. With any other skin the store looks the same as before.\n\nOnly the look changes. Everything in the store works as before.\n\n## How to use it\n\n* Install this mod.\n* Close the Triton Store, wait about ten seconds and open it again. Triton compiles the mod as the store opens.\n* Choose the Win95 skin under Settings > Appearance > Skin.\n\n## Requirements\n\n* **Triton:** Prototype 156 Build 1 or newer.\n* **Triton Store:** 1.0.9 to 1.0.28.\n* **Unlock Win95 Skin:** the store installs it with this mod if you don't have it yet.\n\n## Removing it\n\nUninstall it here, then close and reopen the store.\n\nNot affiliated with or endorsed by Microsoft.",
             "updated": "2026-12-22",
             "app": "triton-store",
-            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24", "1.0.25", "1.0.26", "1.0.27"],
+            "appVersions": ["1.0.9", "1.0.10", "1.0.11", "1.0.12", "1.0.13", "1.0.14", "1.0.15", "1.0.16", "1.0.17", "1.0.18", "1.0.19", "1.0.20", "1.0.21", "1.0.22", "1.0.23", "1.0.24", "1.0.25", "1.0.26", "1.0.27", "1.0.28"],
             "url": "triton-store-win95-v1.0.0/triton-store-win95.zip",
             "sha256": "15226cd311801b3a07201cbec5101d9d49ba4e54d568bf1f987089ffdeb3d19c",
             "size": 14762,
